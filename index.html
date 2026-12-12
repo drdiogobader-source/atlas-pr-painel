@@ -82,7 +82,7 @@ details.lf{margin:3px 0 3px 4px}details.lf>summary{cursor:pointer;font-size:11.5
 .efu th.n{width:100px}.ees th.n,.emu th.n{width:92px}.ees th:nth-child(2),.emu th:nth-child(2){width:44px}.emu th:nth-child(3){width:74px}.emm th:nth-child(1){width:64px}.emm th:nth-child(3){width:66px}.emm th:nth-child(4),.emm th:nth-child(5){width:104px}
 #ach .tw{max-height:calc(100vh - 235px);min-height:320px}#achT th{position:sticky;top:0;background:#162033;white-space:normal}#achT .rg_{width:17%}#achT .on_{width:24%}#achT td.n{width:110px}#achT td.tv_{width:110px}
 @media(max-width:900px){.grid{grid-template-columns:1fr}.ir{grid-template-columns:minmax(0,1fr) 96px}.ir .ip{grid-column:1/3;text-align:left}}
-</style><style>/* Protótipo do piloto 236: ficha lateral em camadas */
+</style><style>
 .p236-oculta{display:none!important}
 .p236-nav{display:flex;flex-wrap:nowrap;gap:3px;margin-top:6px;overflow-x:auto;scrollbar-width:thin;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:24px}
 .p236-nav button{font:inherit;font-size:12px;line-height:22px;padding:0 7px;white-space:nowrap;flex:0 0 auto;border:1px solid var(--bd);border-radius:6px;background:transparent;color:var(--fg);cursor:pointer}
@@ -92,15 +92,15 @@ details.lf{margin:3px 0 3px 4px}details.lf>summary{cursor:pointer;font-size:11.5
 .p236-nav button.on .c{color:#0b1220}
 .p236-parcial{opacity:.85}
 .p236-nota{margin-top:8px}
-/* Protótipo 236, versão completa (por cima do proto.css) */
 
-/* A5: avisos e metadados recolhidos */
+
+
 .p236-avisos{margin:2px 0 4px;font-size:11.5px;color:var(--mu)}
 .p236-avisos summary{cursor:pointer}
 .p236-avisos .al{color:#fbbf24}
 .p236-avisos #sub,.p236-avisos #avad{margin:3px 0 0 14px}
 
-/* A1: cartões do topo compactos (título ao lado, nota na dica); quebram linha só quando não cabem */
+
 .kpis{flex-wrap:wrap!important;gap:5px!important;margin:6px 0!important}
 .kg{flex:1 1 auto!important;padding:3px 9px 4px!important;display:flex;align-items:center;gap:8px}
 .kt{font-size:11.5px!important;writing-mode:horizontal-tb;color:var(--mu);white-space:nowrap}
@@ -109,38 +109,37 @@ details.lf{margin:3px 0 3px 4px}details.lf>summary{cursor:pointer;font-size:11.5
 .kpi span{font-size:11.5px!important;white-space:nowrap}
 .p236-temnota .kt::after{content:' ⓘ';color:var(--ac)}
 
-/* A3: filtros do mapa dentro do cartão do mapa, numa faixa acima dele (a legenda já fica embaixo) */
+
 .p236-mapcard{position:relative}
 .p236-mapctl{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:11.5px;color:var(--mu);padding:0 0 6px;margin-bottom:4px;border-bottom:1px solid var(--bd)}
 .p236-mapctl label{white-space:nowrap}
 .p236-mapctl select{background:var(--cd);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:2px 5px;font-size:11.5px}
 
-/* A4: ficha larga ao abrir hospital */
+
 body.p236-hosp .grid{grid-template-columns:minmax(0,2fr) minmax(0,3fr)!important}
 body.p236-hosp #det{max-height:calc(100vh - 150px)!important}
 
-/* C1: três tamanhos (20 número de destaque, 13 texto, 11,5 nota) */
+
 #det{font-size:13px}
 #det h2{font-size:20px!important}
 #det .sv,#det .ir,#det td,#det th,#det summary,#det .spz,#det .spg{font-size:13px!important}
 #det .m,#det .sm,#det .ic,#det .ip,#det .sk,#det .st,#det .p236-vazios{font-size:11.5px!important}
 
-/* C2: uma cor, um sentido: títulos neutros, azul só para o que é clicável, laranja só alerta */
+
 #det details.b>summary{color:var(--fg)!important;font-weight:600}
 #det details.b>summary b{color:var(--mu)!important;font-weight:400!important}
-/* selos: só o tipo de valor fica neutro (sólido, sólido cinza, tracejado); situação e alerta ficam com a cor do Atlas
-   (verde = cumpre/confere, âmbar = não cumpre/rescindido/parcial); azul de origem fica neutro (azul só para o que é clicável) */
+
 .st.v.p236-tipov{border-color:var(--fg)!important;color:var(--fg)!important}
 .st.p{border-color:var(--mu)!important;color:var(--fg)!important}
 .st.f.p236-tipov{border-color:var(--mu)!important;border-style:dashed!important;color:var(--mu)!important}
 
-/* B3: Situação em grade */
+
 .p236-grade{display:flex;flex-wrap:wrap;gap:6px 14px;margin:2px 0 6px}
 .p236-grade .p236-sep{display:none}
 .p236-cel{display:inline-block;min-width:90px;color:var(--mu);font-size:11.5px}
 .p236-cel b{display:block;font-size:20px;color:var(--fg);font-weight:600;line-height:1.15;font-variant-numeric:tabular-nums}
 
-/* B4: prazos: barra enche conforme o fim se aproxima; laranja (alerta) com 30 dias ou menos */
+
 .p236-pz{display:flex;align-items:center;gap:6px;margin:2px 0 6px}
 .p236-pz b{display:block;flex:0 0 140px;height:6px;border-radius:3px;background:rgba(148,163,184,.18);overflow:hidden}
 .p236-pz i{display:block;height:100%;background:var(--mu)}
@@ -148,20 +147,19 @@ body.p236-hosp #det{max-height:calc(100vh - 150px)!important}
 .p236-pz span{font-size:11.5px;color:var(--mu);white-space:nowrap}
 .p236-pz.perto span{color:#f59e0b;font-weight:600}
 
-/* B5: blocos sem dado numa linha */
+
 .p236-vazio{display:none!important}
 .p236-vazios{margin:8px 0 2px;color:var(--mu)}
 .p236-vazios a{color:var(--ac);cursor:pointer}
 
-/* B6: código de regra só na dica */
+
 .p236-cod{display:none}
 
-/* C4: barra contra a meta de 100% */
+
 .p236-meta{position:relative;height:6px;background:rgba(148,163,184,.18);border-radius:3px;margin-top:3px;grid-column:1/-1;min-width:80px}
 .p236-meta i{position:absolute;left:0;top:0;bottom:0;background:var(--ac);border-radius:3px;opacity:.75}
 .p236-meta u{position:absolute;left:50%;top:-2px;bottom:-2px;width:2px;background:var(--fg)}
-/* Protótipo 237: gráficos dos subitens (escolhidos pelo dono em 11/12/2026). Cores: azul = valor; risco claro = referência;
-   verde/âmbar = acima/abaixo do programado; laranja só alerta; violeta = dinheiro federal; cinza = sem dado ou outros. */
+
 .p237{--ok:#2f9e6e;--ab:#c08a2e;--nd:#3a414b;--est:#3b6ea8;--fed:#7c5fb0;--mun:#2f7556;--al:#f59e0b;--fo:#b45309;--ar:#94a3b8}
 .p237-esc,.p237-esc0{display:none!important}
 details.b.p237-vertab table.p237-esc{display:table!important}
@@ -184,24 +182,24 @@ details.b.p237-vertab table.p237-esc{display:table!important}
 .p237-pilha{display:flex;height:20px;border-radius:4px;overflow:hidden;background:rgba(148,163,184,.12);margin:2px 0 6px}
 .p237-pilha.alta{height:26px}.p237-pilha.fina{height:14px;margin:0}.p237-pilha.sem{background:none}
 .p237-pilha i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:10.5px;color:#e5e7eb;white-space:nowrap;overflow:hidden;border-right:1px solid #111827;min-width:0}
-/* P1 régua contra os pares, embaixo do indicador */
+
 .p237-irp{flex-wrap:wrap}
 .p237-rp{position:relative;flex-basis:100%;height:6px;margin:2px 0 3px;background:rgba(148,163,184,.14);border-radius:3px}
 .p237-rp i{position:absolute;left:0;top:0;bottom:0;background:#3b6ea8;border-radius:3px}
 .p237-rp u{position:absolute;top:-3px;bottom:-3px;width:2px;background:#e5e7eb}
-/* P2 contrato × produzido */
+
 tr.p237-ok .rg i:first-child{background:#2f9e6e!important}tr.p237-ab .rg i:first-child{background:#c08a2e!important}
-/* P3 série */
+
 .p237-bars{position:relative}
 .p237-bars>div.p237-alto{filter:brightness(1.35)}.p237-bars>div.p237-alto span,.p237-bars>div.p237-baixo span{color:#e5e7eb;font-weight:700}
 .p237-bars>div.p237-baixo{filter:saturate(.3)}
 .p237-bars>div.p237-med{position:absolute;flex:none;width:auto;background:none;left:0;right:0;border-top:1px dashed #e5e7eb;pointer-events:none;height:0}
 .p237-bars>div.p237-med span{left:auto!important;width:auto;text-align:right;top:-14px!important;font-size:10px;color:#e5e7eb;position:absolute;right:0;top:-15px;font-size:10.5px;background:#111827;padding:0 3px;color:#e5e7eb}
-/* P5 barras horizontais */
+
 .p237-hb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) 118px;gap:8px;align-items:center;padding:1px 0}
 .p237-hb.proprio span:first-child{font-weight:700}.p237-hb.proprio .p237-tr>i{background:#60a5fa}
 .p237-hb span:last-child{font-size:11px;color:#9ca3af;white-space:nowrap}.p237-hb b{color:#e5e7eb}
-/* P6 linha do tempo */
+
 .p237-tl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) 118px;gap:8px;align-items:center;padding:3px 0;border-bottom:1px solid rgba(51,65,85,.45)}
 .p237-mu{color:#9ca3af;font-size:11px}
 .p237-tlx{position:relative;height:14px;border-left:1px solid #9ca3af}.p237-tlx span{position:absolute;top:0;font-size:10.5px;color:#9ca3af;border-left:1px solid #334155;padding-left:2px}
@@ -210,27 +208,27 @@ tr.p237-ok .rg i:first-child{background:#2f9e6e!important}tr.p237-ab .rg i:first
 .p237-tlt em{position:absolute;top:-1px;font-style:normal;font-size:10.5px;color:#9ca3af;white-space:nowrap}
 .p237-tlt em[style*="right"]{color:#e5e7eb}
 .p237-tl.perto .p237-tlt i{background:#f59e0b}.p237-tl.perto em{color:#f59e0b;font-weight:600}
-/* P8 barra pequena por programa ou requisito */
+
 .p237-pg{display:flex;height:7px;width:100%;max-width:220px;margin-top:3px;border-radius:2px;overflow:hidden;background:rgba(148,163,184,.12)}
 .p237-pg i{display:block;height:100%}
-/* P9 P10 halteres */
+
 .p237-hm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 118px;gap:8px;align-items:center;padding:2px 0;border-bottom:1px solid rgba(51,65,85,.45)}
 .p237-hmt{position:relative;height:12px}.p237-hmt .seg{position:absolute;top:5px;height:2px;background:#9ca3af}
 .p237-hm.sobe .seg{background:#34d399}.p237-hm.desce .seg{background:#d97706}
 .p237-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;vertical-align:-1px}
 .p237-hmt .p237-dot{position:absolute;top:1.5px;margin-left:-4.5px}.p237-dot.a{background:#64748b}.p237-hm.igual .p237-hmt .p237-dot.b{box-shadow:0 0 0 2px #64748b}.p237-hmt .p237-dot.a{width:11px;height:11px;margin-left:-5.5px;top:.5px}.p237-dot.b{background:#60a5fa;z-index:1}
 .p237-hm.sobe em,.p237-sobe{color:#34d399}.p237-hm.desce em,.p237-desce{color:#d97706}
-/* P11 partos */
+
 .p237-pt{display:grid;grid-template-columns:90px minmax(0,1.5fr) 118px;gap:8px;align-items:center;padding:3px 0}
 .p237-pt2{display:flex;flex-direction:column;gap:3px}.p237-pt2 .p237-tr{height:8px}.p237-pt2 .p237-tr i.ces{background:#8bb2dc}
-/* P12 P14 P16 linhas com pilha */
+
 .p237-pgl{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.5fr) 118px;gap:8px;align-items:center;padding:3px 0;border-bottom:1px solid rgba(51,65,85,.45)}
-/* P15 régua com o mínimo legal */
+
 .p237-rg{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;margin:16px 0 4px}
 .p237-rg u{position:absolute;top:-4px;bottom:-4px;width:2px;background:#f59e0b}
 .p237-rg u span{position:absolute;bottom:13px;left:-20px;font-size:10.5px;color:#f59e0b;white-space:nowrap;text-decoration:none}
 .p237-rg b{font-size:15px}
-/* P17 idade da fonte */
+
 .p237-idade{display:inline-flex;align-items:center;gap:5px;margin-left:8px;color:#9ca3af;font-size:11px}
 .p237-idade .p237-tr{width:60px;height:6px}.p237-idade .p237-tr i{background:#64748b}.p237-idade.velha .p237-tr i{background:#f59e0b}
 @media (max-width:600px){.p237-idade .p237-tr{display:none}.p237-idade{margin-left:0;display:block}.p237-tlt{height:auto;min-height:13px;background:none}.p237-tlt i{height:8px}.p237-tlt em{position:static;display:block;margin:2px 0 0!important}.p237-tlt .p237-adt{display:none}.p237-tl,.p237-hb,.p237-hm,.p237-pgl,.p237-pt{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}.p237-tl>:last-child,.p237-hb>:last-child,.p237-hm>:last-child,.p237-pgl>:last-child,.p237-pt>:last-child{grid-column:1/-1;text-align:left}}
@@ -244,7 +242,7 @@ tr.p237-ok .rg i:first-child{background:#2f9e6e!important}tr.p237-ab .rg i:first
 .p237-pilha i span.p237-fixo{font-weight:600}
 #b_destino .p237-pilha{gap:2px;background:#0b1220}
 #b_destino .p237-pilha i{border-right:0}
-/* Piloto 238: cirúrgicas (areia, desde o A2 do 239), clínicas (verde-água), obstétricas (rosa), outras (cinza). */
+
 .p238-kp{flex-basis:100%;margin-top:5px}
 .p238-pilha{display:flex;height:7px;border-radius:3px;overflow:hidden;background:rgba(148,163,184,.12)}
 .p238-pilha i{display:block;height:100%}
@@ -263,7 +261,7 @@ tr.p237-ok .rg i:first-child{background:#2f9e6e!important}tr.p237-ab .rg i:first
 .p238-med{position:absolute;left:0;right:0;z-index:0;border-top:1px dashed #e5e7eb;pointer-events:none;height:0}
 .p238-meses{display:flex;gap:3px;padding:0 2px;margin-bottom:4px;font-size:9.5px;color:#9ca3af}.p238-meses span{flex:1;text-align:center}
 .p238-temserie>.bars,.p238-temserie>.bl,.p238-temserie>.p237-nota{display:none!important}
-/* Piloto 239: faixa de identidade (S1), destaques (S2), topo baixo (D1), ficha larga em todos os níveis (D3). */
+
 #p239-topo{margin:6px 0 8px}
 .p239-id{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);gap:6px 18px;align-items:end;border-bottom:1px solid var(--bd);padding-bottom:6px}
 .p239-ide{min-width:0}
@@ -291,7 +289,7 @@ tr.p237-ok .rg i:first-child{background:#2f9e6e!important}tr.p237-ab .rg i:first
 .p239-mais>summary::before{content:"▸ "}
 .p239-mais[open]>summary::before{content:"▾ "}
 .p239-mais #kpis{margin-top:4px}
-/* D3: ficha larga em todos os níveis (o 236 fazia só no hospital) */
+
 body.p239 .grid{grid-template-columns:minmax(0,2fr) minmax(0,3fr)!important}
 body.p239 #map{width:100%;height:auto}
 .p236-cod{display:none!important}
@@ -304,7 +302,7 @@ body.p239 #map{width:100%;height:auto}
   body.p239 .grid{grid-template-columns:minmax(0,1fr)!important}
 }
 
-/* Situação do Resumo em cartões (rótulo em cima, número, detalhe) */
+
 #det .sn .sv.p239-movido{display:none!important}
 .p239-sitg{min-width:0}
 .p239-sitl{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:6px;margin:2px 0 4px}
@@ -316,14 +314,12 @@ body.p239 #map{width:100%;height:auto}
 .p239-sd{font-size:11.5px;color:#cbd5e1;line-height:1.25}
 .p239-sn{font-size:11.5px;color:#9ca3af;margin:0 0 2px}
 
-/* N1: voltar uma camada no mapa */
+
 .p239-volta{display:inline-flex;align-items:center;gap:4px;margin:0 0 6px;padding:5px 12px;min-height:32px;font:inherit;font-size:13px;
   color:var(--ac);background:#0f172a;border:1px solid var(--bd);border-radius:16px;cursor:pointer;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .p239-volta:hover{border-color:var(--ac)}
 @media (max-width:700px){.p239-volta{min-height:38px;font-size:13px}}
-/* Piloto 240 (dono, 12/12/2026: "criar uma versao para celular"): camada de celular por cima do 239.
-   Só vale abaixo de 700 px. Não muda texto nem número: reordena, solta a rolagem da ficha para a página,
-   amplia a área de toque e põe as abas da ficha numa faixa que rola de lado. Tamanhos de letra: os três do A1 (16, 13, 11,5). */
+
 @media (max-width:700px){
   body{padding:8px 8px 40px!important}
   h1{font-size:16px!important;margin:4px 0!important}
@@ -332,7 +328,7 @@ body.p239 #map{width:100%;height:auto}
   .ctl{flex-wrap:wrap;gap:6px!important}
   #busca{width:100%!important;font-size:16px!important;min-height:40px;padding:6px 10px}
   #lkA{font-size:13px;padding:6px 0}
-  /* topo: identidade e destaques */
+  
   #p239-topo{margin:4px 0 6px}
   .p239-nome{white-space:normal!important}
   .p239-dest{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px!important}
@@ -349,9 +345,9 @@ body.p239 #map{width:100%;height:auto}
   #ach,#ach *{max-width:100%}
   #ach label{display:flex;flex-wrap:wrap;gap:4px}
   #ach select{width:100%;font-size:16px;min-height:36px;min-width:0}
-  /* diagnóstico: rótulo (PRAZOS etc.) em cima do texto, não numa coluna estreita */
+  
   #det .sn{grid-template-columns:minmax(0,1fr)!important;gap:2px!important}
-  /* achados: cada linha da tabela vira um cartão; o rótulo da coluna vai antes do valor */
+  
   #ach .tw table,#ach .tw tbody,#ach .tw tr,#ach .tw td{display:block;width:auto!important;max-width:100%}
   #ach .tw tr:first-child{display:none}
   #ach .tw tr{border:1px solid var(--bd);border-radius:8px;background:var(--cd);margin:0 0 8px;padding:7px 10px}
@@ -361,28 +357,27 @@ body.p239 #map{width:100%;height:auto}
   #ach .tw td.rg_,#ach .tw td.tv_{display:inline-block;margin-right:8px}
   .p239-mais>summary{padding:8px 0;font-size:13px!important}
   .p239-idd .p238-kp{min-width:0!important;max-width:none!important}
-  /* ficha sem rolagem interna (rola a página); o mapa sobe para o topo pelo proto6.js */
+  
   .grid{display:flex!important;flex-direction:column;gap:8px}
   .grid>*{min-width:0!important;max-width:100%!important;width:100%}
-  /* body.p236-hosp #det (proto2: altura limitada a 100vh-150px) é mais específica que #det: sem repetir o seletor dela,
-     a ficha de hospital ficava com altura fixa e o conteúdo, sem rolagem, vazava por cima do mapa e da tabela (print do dono, Android, 12/12/2026) */
+  
   #det,body.p236-hosp #det{order:-1;max-height:none!important;overflow:visible!important}
   #det .cab{min-width:0;max-width:100%}
   .p236-mapcard{order:1}
   #map{max-height:62vh!important}
-  /* abas da ficha: uma faixa que rola de lado, presa no alto ao rolar a ficha */
+  
   #det .p236-nav{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;
     position:sticky!important;top:0;z-index:5;background:var(--cd);margin:0 -10px;padding:6px 10px;gap:6px;
     -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
   #det .p236-nav::-webkit-scrollbar{display:none}
   #det .p236-nav button{flex:none;min-height:36px;padding:6px 12px!important;font-size:13px!important}
   #det details.b>summary{padding:8px 0;min-height:36px}
-  /* tabelas rolam dentro do próprio bloco */
+  
   #det table{display:block;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
   .tw{overflow-x:auto}
   #tabs{display:flex;overflow-x:auto;flex-wrap:nowrap!important;gap:6px}
   #tabs a{flex:none;padding:8px 10px!important}
-  /* controles do mapa em duas colunas com área de toque */
+  
   .p236-mapcard select{font-size:16px!important;min-height:36px;max-width:100%}
   .p236-mapcard label{display:inline-flex;align-items:center;gap:4px;margin:2px 6px 2px 0}
   .p240-voltar{display:block}
@@ -391,7 +386,7 @@ body.p239 #map{width:100%;height:auto}
 .p240-voltar{display:none;position:fixed;right:12px;bottom:12px;z-index:20;width:44px;height:44px;border-radius:22px;border:1px solid var(--bd);
   background:#1e293b;color:#e5e7eb;font-size:16px;line-height:42px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.5)}
 .p240-voltar[hidden]{display:none!important}
-</style><script src="dados/proto238.js"></script></head><body>
+</style><script src="dados/proto238.js?v=f96fbd4d98"></script></head><body>
 <h1>Atlas PR <span style="font-weight:400;color:var(--mu);font-size:13px">hospitais do Paraná em cinco níveis</span></h1>
 <div class="sub" id="sub"></div>
 <div class="sub" id="avad" style="color:#fbbf24;display:none"></div>
@@ -416,7 +411,7 @@ body.p239 #map{width:100%;height:auto}
 </div>
 <div id="ach" style="display:none"></div>
 <div class="nota" id="nota"></div>
-<script src="dados/base.js"></script>
+<script src="dados/base.js?v=f96fbd4d98"></script>
 <script>
 "use strict";
 const B=window.ATLAS_BASE, $=s=>document.querySelector(s);
@@ -457,15 +452,15 @@ function nomeInd(cod,nivel){let n=CAD[cod].n;if(nivel==='macro')n=n.replace('na 
  if(['eletivas_fora','ortopedia_fora','ortopedia_valor_fora'].includes(cod))n+=nivel==='municipio'?' do município':nivel==='regional'?' da regional':nivel==='macro'?' da macrorregião':'';return n}
 function curto(cod,nivel){let n=CURTO[cod]||CAD[cod].n;if(nivel==='macro')n=n.replace('própria regional','própria macrorregião');return n}
 function ir(nivel,id){location.hash='#'+nivel+'/'+id+(sus?'':'/todos')}
-function carregar(nivel,id,cb){const k=nivel+'/'+id;if(CACHE[k])return cb(CACHE[k]);const s=document.createElement('script');s.src='dados/'+nivel+'_'+id+'.js';
+function carregar(nivel,id,cb){const k=nivel+'/'+id;if(CACHE[k])return cb(CACHE[k]);const s=document.createElement('script');s.src='dados/'+nivel+'_'+id+'.js?v=f96fbd4d98';
  s.onload=()=>{s.remove();cb(CACHE[k]||null)};s.onerror=()=>{s.remove();cb(null)};document.head.appendChild(s)}
 
 function avisoRazao(){const {nivel,id}=cur;
- if(nivel==='hospital'){const h=B.ent.hospital[id];return h.mp!=null?`<div class="ka" id="razaoA" data-fora="1">Fora do produzido ÷ programado: o contrato lido começou em ${dt(h.mp)||'data não lida'}, depois do período da produção (decisão do dono de 30/11/2026). A comparação aparece no bloco “Contratado × produzido”, como ponto de partida.</div>`:''}
+ if(nivel==='hospital'){const h=B.ent.hospital[id];return h.mp!=null?`<div class="ka" id="razaoA" data-fora="1">Fora do produzido ÷ programado: o contrato lido começou em ${dt(h.mp)||'data não lida'}, depois do período da produção (critério do Atlas desde 30/11/2026). A comparação aparece no bloco “Contratado × produzido”, como ponto de partida.</div>`:''}
  if(!F||!F.razao)return'';const k=sus?'s':'t',n=F.razao.n[k]||{},fo=F.razao.fora[k]||[];if(!Object.keys(n).length&&!fo.length)return'';
  const nn=[[n.urgencia_sobre_programado,'na urgência'],[n.eletivas_sobre_programado,'nas eletivas'],[n.consultas_sobre_programado,'nas consultas']];
  return `<div class="ka" id="razaoA" data-fora="${fo.length}">Média mensal produzida em 12 meses ÷ programação mensal dos contratos da SESA, só nos hospitais com a programação lida: `+(nn.some(z=>z[0])?nn.map(z=>`${int(z[0]||0)} ${z[1]}`).join(', ')+'.':'nenhum hospital daqui entra na conta.')
-  +(fo.length?` Ficam fora, por decisão do dono de 30/11/2026, porque o contrato lido começou depois do período da produção: ${fo.map(c=>lk('hospital',c,B.ent.hospital[c].n)).join(', ')}.`:'')+`</div>`}
+  +(fo.length?` Ficam fora, por critério do Atlas desde 30/11/2026, porque o contrato lido começou depois do período da produção: ${fo.map(c=>lk('hospital',c,B.ent.hospital[c].n)).join(', ')}.`:'')+`</div>`}
 function kpis(){const {nivel,id}=cur;let o='';
  KP.forEach(([k,t,L])=>{const it=L.filter(c=>aplica(c,nivel)&&!(nivel==='hospital'&&c==='hospitais')).map(c=>[c,V(nivel,id,c)]).filter(z=>z[1]!=null),av=k==='contrato'?avisoRazao():'';
   if(it.length||av)o+=`<div class="kg"${av?' style="max-width:640px"':''}><div class="kt">${t}</div><div class="kr">${it.map(([c,v])=>`<div class="kpi" data-k="${c}" data-v="${v}"><b>${fv(c,v,true)}</b><span>${esc(curto(c,nivel))}</span></div>`).join('')}</div>${av}</div>`});
@@ -489,7 +484,7 @@ const lk=(nivel,id,t)=>`<a style="color:var(--ac);cursor:pointer" data-go="${niv
 function bContratos(){const C=F.contratos||[];if(!C.length)return bloco('contratos','Contratos','nenhum contrato no banco','<div class="sm">Nenhum contrato deste hospital foi encontrado nas fontes (PNCP, GMS, TCE-PR, FUNEAS).</div>');
  const S=C.filter(c=>c.vig&&c.soma),Fo=C.filter(c=>c.vig&&!c.soma),E=C.filter(c=>!c.vig),tot=g=>S.filter(c=>c.soma===g).reduce((a,c)=>a+(c.mensal||0),0);
  const nomeG={sesa:'SESA',outros:'municípios e consórcios',funeas:'FUNEAS'};
- const adit=d=>d?`<div class="sm ad" style="color:#fbbf24" title="O PNCP registra um termo aditivo, lido e conferido com o registro, que prorroga o contrato até ${dt(d)}. A ficha mostra o fim que está no GMS, que é anterior (regra V4, decisão do dono de 21/11/2026, mantida em 02/12/2026).">aditivo até ${dt(d)}</div>`:'';
+ const adit=d=>d?`<div class="sm ad" style="color:#fbbf24" title="O PNCP registra um termo aditivo, lido e conferido com o registro, que prorroga o contrato até ${dt(d)}. A ficha mostra o fim que está no GMS, que é anterior (regra V4 do Atlas, de 21/11/2026, mantida em 02/12/2026).">aditivo até ${dt(d)}</div>`:'';
  const selo=c=>c.prova?`<span class="st p">${esc(c.prova)}</span>`:'';
  const lin=c=>[`${c.url?`<a href="${esc(c.url)}" target="_blank" rel="noopener" style="color:var(--ac)">${esc(c.orgao||'órgão não informado')}</a>`:esc(c.orgao||'órgão não informado')}<div class="sm" title="${esc(c.obj||'')}">${esc(c.tipo||'')}${c.num?' · nº '+esc(c.num):''} · ${esc(c.fonte)}${c.cons?' · consórcio':''}</div>`,c.mensal!=null?'R$\u00a0'+int(c.mensal):'sem valor',(dt(c.fim)||'—')+adit(c.adit),selo(c)];
  const H=[['Órgão, tipo e fonte'],['R$ por mês',1],['Fim',1],['Prova']];
@@ -516,7 +511,7 @@ function fvFato(campo,v){if(v==null)return'';
  const resto=Object.entries(v).filter(([k,x])=>!usados.has(k)&&x!=null&&x!=='').map(([k,x])=>`${esc(NCHAVE[k]||k.replace(/_/g,' '))}: ${fvSimples(k,x)}`).join(' · ');
  return pr?(pr+(resto?`<div class="sm">${resto}</div>`:'')):resto}
 function seloFato(f){const s={s:'<span class="st v" title="Outro modelo conferiu o fato contra o documento e o sustentou.">auditado</span>',p:'<span class="st f" title="O auditor achou um defeito menor na descrição; o fato existe no documento.">parcial</span>',n:'<span class="st e" title="Nenhum auditor viu este fato. O trecho foi conferido por programa.">não auditado</span>'}[f[5]];
- return s+(f[7]?' <span class="st p" title="Fato de uma das dez fichas que o dono conferiu em 26/11/2026.">conferido pelo dono</span>':'')}
+ return s+(f[7]?' <span class="st p" title="Fato de uma das dez fichas que o autor conferiu em 26/11/2026.">conferido pelo autor</span>':'')}
 function bMeta(){const M=F.meta;if(!M)return'';const L=M.linhas,um=k=>L.find(l=>l[0]===k),mref=(L.find(l=>l[5])||[])[5];
  const q=(l)=>l[2]==='R$ por mês'?v=>'R$\u00a0'+int(v):v=>Number.isInteger(v)?int(v):nf(v,1);
  const rz=l=>l[6]==null?(l[3]==null?'<span class="sm">sem meta própria</span>':'<span class="sm">sem produção no período</span>'):`<span class="rg"><i style="width:${Math.min(100,l[6]/1.5)}%"></i><i class="mk"></i></span><b>${l[6]>0&&l[6]<0.05?'<0,1':nf(l[6],1)}%</b>`;
@@ -530,7 +525,7 @@ function bMeta(){const M=F.meta;if(!M)return'';const L=M.linhas,um=k=>L.find(l=>
  let o=M.posterior?`<div class="sm av">O contrato desta programação começou em ${dt(M.inicio)}, depois do período da produção. Os números mostram o ponto de partida, não o cumprimento deste contrato.</div>`:'';
  o+=t+`<div class="sm">${mref?`Produzido: média de ${mref}\u00a0${mref===1?'mês':'meses'} com produção, salvo onde a linha diz outro número. `:''}A barra vai até 150%; o traço marca 100%. A programação é a quantidade mensal escrita no contrato; se ela vale como meta ou como teto depende das cláusulas de cada contrato.</div>`;
  if(M.origem)o+=`<div class="sm">Internações: contrato ${esc(M.contratos)}, ${esc(M.origem)}: ${esc(M.onde)}.</div>`;
- if(M.origem==='quadros lidos por agente')o+=`<div class="sm" style="color:#fbbf24">Leitura do agente do legado, não conferida pelo dono.</div>`;
+ if(M.origem==='quadros lidos por agente')o+=`<div class="sm" style="color:#fbbf24">Leitura do agente do legado, não conferida pelo autor.</div>`;
  if(M.consultas_origem&&M.consultas_origem!==M.origem)o+=`<div class="sm">Consultas: ${esc(M.consultas_origem)}.</div>`;
  if(M.incompleta)o+=`<div class="sm" style="color:#fbbf24">A programação pode estar incompleta: ${M.incompleta.length===1?'há um contrato regular vigente':'há '+M.incompleta.length+' contratos regulares vigentes'} sem quadro de internação lido (${M.incompleta.map(x=>esc(x[0])+', R$\u00a0'+int(x[1])+' por mês').join('; ')}).</div>`;
  if(um('valor_internacao'))o+=`<div class="sm">Valor: R$ dos quadros de internação do contrato contra o valor total aprovado no SIH. A diferença não é ganho nem perda: depende de a linha ser paga por produção ou por valor fixo.</div>`;
@@ -553,7 +548,7 @@ function bLeitura(){const L=F.leitura;if(!L)return'';const C=(F.contratos||[]).f
  let o=`<div class="sm" id="leituraC" data-contratos="${C.length}" data-fatos="${nf_}">Leitura em ${C.filter(c=>c.vig).length} de ${vig.length} ${vig.length===1?'contrato vigente':'contratos vigentes'} deste hospital${C.some(c=>!c.vig)?` e em ${C.filter(c=>!c.vig).length} já ${C.filter(c=>!c.vig).length===1?'encerrado':'encerrados'}`:''}. Cada fato foi lido por modelo no documento e conferido por programa: o trecho está na página citada e os números do fato estão no trecho. Selo do auditor (outro modelo): ${int(conta('s'))} ${conta('s')===1?'auditado':'auditados'}, ${int(conta('p'))} ${conta('p')===1?'parcial':'parciais'}, ${int(conta('n'))} não ${conta('n')===1?'auditado':'auditados'}.${nlote?` Destes, ${int(nlote)} ${nlote===1?'fato foi lido':'fatos foram lidos'} pelo leitor próprio do Atlas e ${nlote===1?'leva':'levam'} a marca do lote.`:''}</div>`;
  const NSELO={s:'auditados por outro modelo',p:'com ressalva do auditor (parcial)',n:'não auditados'};
  C.forEach((c,i)=>{const l=L[c.k],um=l.fatos.every(f=>f[5]===l.fatos[0][5]&&f[7]===l.fatos[0][7]);let h=l.resumo?`<div class="ic">${esc(l.resumo)}</div>`:'';
-  h+=`<div class="sm">Documentos lidos: ${l.docs.map((d,j)=>`${j+1}. ${d[1]?`<a href="${esc(d[1])}" target="_blank" rel="noopener" style="color:var(--ac)">${esc(d[0])}</a>`:esc(d[0])}`).join(' · ')} · ${int(l.paginas)} ${l.paginas===1?'página':'páginas'} · lido em ${dt(l.lido_em)}${um?` · todos os fatos deste contrato: ${NSELO[l.fatos[0][5]]}${l.fatos[0][7]?', em ficha conferida pelo dono em 26/11/2026':''}`:''}</div>`;
+  h+=`<div class="sm">Documentos lidos: ${l.docs.map((d,j)=>`${j+1}. ${d[1]?`<a href="${esc(d[1])}" target="_blank" rel="noopener" style="color:var(--ac)">${esc(d[0])}</a>`:esc(d[0])}`).join(' · ')} · ${int(l.paginas)} ${l.paginas===1?'página':'páginas'} · lido em ${dt(l.lido_em)}${um?` · todos os fatos deste contrato: ${NSELO[l.fatos[0][5]]}${l.fatos[0][7]?', em ficha conferida pelo autor em 26/11/2026':''}`:''}</div>`;
   GF.forEach(([g,campos])=>{const fs=l.fatos.filter(f=>campos.includes(f[0]));if(!fs.length)return;
    h+=`<details class="lf"><summary>${esc(g)} <b>${fs.length}</b></summary>${tb(um?[['O que o contrato diz']]:[['O que o contrato diz'],['Selo']],fs.map(f=>[`${campos.length>1?`<span class="sm">${esc(NCAMPO[f[0]]||f[0])}:</span> `:''}${fvFato(f[0],f[1])}${f[8]?' <span class="sm">(interpretação do leitor)</span>':''}${f[11]?` <span class="st p" title="Lido pelo leitor próprio do Atlas (Opus), conferido por programa nesta construção e auditado pelo Codex (decisão 40)">Atlas · lote ${esc(f[11])}</span>`:''}${f[9]?`<div class="sm">Observação do leitor: ${esc(f[9])}</div>`:''}<div class="tx">“${esc(f[4])}” <span>doc.\u00a0${f[2]+1}, pág.\u00a0${f[3]}</span></div>${f[6]?`<div class="sm" style="color:#fbbf24">Ressalva do auditor. ${esc(f[6])}</div>`:''}${f[10]?`<div class="sm">Corrigido depois da auditoria: ${esc(f[10])}</div>`:''}`].concat(um?[]:[seloFato(f)])))}</details>`});
   if(l.nao_achou.length)h+=`<details class="lf"><summary>O que o leitor procurou e não achou <b>${l.nao_achou.length}</b></summary><ul class="ul">${l.nao_achou.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`;
@@ -563,7 +558,7 @@ function bLeitura(){const L=F.leitura;if(!L)return'';const C=(F.contratos||[]).f
  return bloco('leitura','O que os contratos dizem',`${C.length} ${C.length===1?'contrato lido':'contratos lidos'} · ${int(nf_)} ${nf_===1?'fato':'fatos'}`,o)}
 function bProgramas(){const P=F.programas;if(!P)return'';const PG=B.programas,RQ=Object.fromEntries(B.requisitos.map(r=>[r[0],r])),E={c:['cumpre','v'],n:['não cumpre','f'],d:['não dá para dizer','e']};
  const ct=k=>P.req.filter(r=>r[1]===k).length,vig=g=>g.fim?`vale até ${dt(g.fim)}`:(g.obs?esc(g.obs):''),vigc=g=>g.fim?`vale até ${dt(g.fim)}`:'';
- let o=`<div class="sm" id="progC" data-req="${P.req.length}" data-c="${ct('c')}" data-n="${ct('n')}" data-d="${ct('d')}" data-comp="${P.comp.length}" data-inc="${P.inc.length}">Cada requisito é avaliado por programa contra o cadastro deste banco: cumpre, não cumpre ou não dá para dizer (quando o cadastro não permite responder, e vira pergunta ao hospital ou ao gestor). A frase de cada requisito foi escrita pelo agente a partir da norma e não foi conferida pelo dono; passe o mouse na frase para ver o trecho da norma. São os requisitos de quatro programas, escritos primeiro para um hospital de ortopedia.</div>`;
+ let o=`<div class="sm" id="progC" data-req="${P.req.length}" data-c="${ct('c')}" data-n="${ct('n')}" data-d="${ct('d')}" data-comp="${P.comp.length}" data-inc="${P.inc.length}">Cada requisito é avaliado por programa contra o cadastro deste banco: cumpre, não cumpre ou não dá para dizer (quando o cadastro não permite responder, e vira pergunta ao hospital ou ao gestor). A frase de cada requisito foi escrita pelo agente a partir da norma e não foi conferida pelo autor; passe o mouse na frase para ver o trecho da norma. São os requisitos de quatro programas, escritos primeiro para um hospital de ortopedia.</div>`;
  if(P.comp.length)o+=`<div class="sm" style="margin-top:6px"><b>No contrato vigente da SESA</b></div>`+tb([['Programa'],['Contrato'],['Linha no documento'],['R$ por mês',1],['Norma']],P.comp.map(c=>{const g=PG[c[2]]||{};return[`<span title="${esc(g.obs||'')}">${esc(g.nome||c[2])}</span><div class="sm">${esc(g.norma||'')}${vigc(g)?' · '+vigc(g):''}</div>`,`<span style="white-space:nowrap">${esc(c[0]||'sem número')}</span>`,`<span style="overflow-wrap:anywhere">${esc(c[3]||'—')}</span>`,`<span class="pc">${nf(c[4],2)}</span>`,c[5]?'<span class="st v" title="Algum documento deste contrato cita uma norma do programa.">citada no contrato</span>':'<span class="st e" title="Nenhum documento deste contrato com texto cita norma do programa; o programa foi identificado pelo rótulo da linha.">pelo rótulo</span>']}));
  const ordem=[...new Set(B.requisitos.map(r=>r[1]))];
  for(const pg of ordem){const L=P.req.filter(r=>RQ[r[0]][1]===pg),g=PG[pg]||{},n=k=>L.filter(r=>r[1]===k).length;if(!L.length)continue;
@@ -573,7 +568,7 @@ function bProgramas(){const P=F.programas;if(!P)return'';const PG=B.programas,RQ
  return bloco('programas','Programas e requisitos',`${ct('c')} cumpre · ${ct('n')} não cumpre · ${ct('d')} não dá para dizer`,o)}
 function bReqN(){const R=F.requisitos;if(!R)return'';const t=R[sus?'s':'t'],PG=B.programas,L=B.requisitos.filter(r=>t[r[0]]);if(!L.length)return'';const nh=Object.values(t)[0].reduce((a,b)=>a+b,0);
  const z=(x,c)=>x?`<span class="${c}">${int(x)}</span>`:'<span class="qd">—</span>',barra=v=>`<div class="emp">${[['#34d399',v[0]],['#f59e0b',v[1]],['#5b6470',v[2]]].filter(x=>x[1]).map(x=>`<i style="width:${100*x[1]/nh}%;background:${x[0]}"></i>`).join('')}</div>`;
- let o=`<div class="sm" id="reqN" data-h="${nh}" data-s="${L.map(r=>t[r[0]].join(',')).join(';')}">Quantos hospitais abaixo desta entidade estão em cada situação, requisito a requisito. A barra mostra a proporção: verde cumpre, amarelo não cumpre, cinza não dá para dizer. A frase de cada requisito foi escrita pelo agente e não foi conferida pelo dono; passe o mouse para ver o trecho da norma. Requisito que depende do gestor ou de pergunta fica sempre em “não dá para dizer”. A lista do Quadro I da Deliberação CIB 416/2026 só foi lida em três regionais (9ª, 10ª e 20ª).</div>`;
+ let o=`<div class="sm" id="reqN" data-h="${nh}" data-s="${L.map(r=>t[r[0]].join(',')).join(';')}">Quantos hospitais abaixo desta entidade estão em cada situação, requisito a requisito. A barra mostra a proporção: verde cumpre, amarelo não cumpre, cinza não dá para dizer. A frase de cada requisito foi escrita pelo agente e não foi conferida pelo autor; passe o mouse para ver o trecho da norma. Requisito que depende do gestor ou de pergunta fica sempre em “não dá para dizer”. A lista do Quadro I da Deliberação CIB 416/2026 só foi lida em três regionais (9ª, 10ª e 20ª).</div>`;
  for(const pg of [...new Set(L.map(r=>r[1]))]){const Lp=L.filter(r=>r[1]===pg),g=PG[pg]||{},dec=Lp.filter(r=>t[r[0]][0]+t[r[0]][1]>0).length;
   o+=`<details class="lc pr" open><summary>${esc(g.nome||pg)}<b>${Lp.length}\u00a0requisitos · ${dec}\u00a0com\u00a0resposta\u00a0no\u00a0cadastro</b></summary><div class="rqn">`
    +tb([['Requisito'],['De quem'],['Cumpre',1],['Não cumpre',1],['Não dá para dizer',1]],Lp.map(r=>{const v=t[r[0]];return[`<span class="rq" title="${esc(r[6]||'')}: ${esc(r[7]||'')}">${esc(r[3])}</span>${barra(v)}`,esc(r[2]),z(v[0],'qc'),z(v[1],'qn'),z(v[2],'qd')]}))+`</div></details>`}
@@ -666,10 +661,10 @@ function bExterna(){const X=F.externa;if(!X||!X.length)return'';const nm={popula
  return bloco('externa','Conferência com fonte externa',`${ok} de ${X.length} conferem`,tb([['Total'],['Fonte externa',1],['Atlas',1],['Diferença',1],['Resultado']],X.map(x=>[esc(nm[x.total]||x.total),int(x.externo),x.atlas==null?'—':int(x.atlas),x.dif==null?'—':(x.dif>=0?'+':'−')+nf(Math.abs(x.dif),2)+'%',`<span class="st ${x.veredito==='confere'?'v':'f'}">${esc(x.veredito)}</span>`]))+X.map(x=>`<div class="sm" style="margin-top:4px"><b>${esc(nm[x.total]||x.total)}:</b> ${esc(x.fonte)}, ${esc(x.referencia)}, lido em ${dt(x.consultado_em)}. ${esc(x.obs||'')}</div>`).join(''))}
 function bSobre(){return bloco('sobre','Sobre os dados',`banco de ${dt((B.construido||'').slice(0,10))}`,tb([['Fonte'],['Arquivo mais recente',1]],B.fontes.map(f=>[esc(f[0]),f[1]?dt(f[1].slice(0,10)):'sem leitura']))+`<div class="sm">Banco ${esc(B.banco)}, construído em ${dt((B.construido||'').slice(0,10))}; ${int(B.checagens.ok)} de ${int(B.checagens.total)} checagens sem falha. Contratos vigentes em ${dt(B.data_referencia)}; pagamentos até ${dt(B.pagamentos_ate)}; internações de ${dt(B.sih[0])} a ${dt(B.sih[1])}. ${esc(B.excecao)}</div>`)}
 
-// fase 8: achados, oportunidades, emendas e teto do Agora Tem
+
 const RG=B.regras||{},TVC={contratado:'v','orçamento FUNEAS':'v','tabela SUS':'p',teto:'f',estimativa:'f'},ACH_T=['contratado','orçamento FUNEAS','tabela SUS','teto','estimativa'],rs_=v=>'R$\u00a0'+int(v),ou=v=>v!=null?rs_(v):'—';
 const mai=s=>s.charAt(0).toUpperCase()+s.slice(1),selo=t=>t?`<span class="st ${TVC[t]||'e'}">${esc(t)}</span>`:'',rgn=r=>`<b>${esc(r)}</b> ${esc((RG[r]||[''])[0])}`,lkA=(q,t)=>`<a style="color:var(--ac);cursor:pointer" data-ach="${esc(q)}">${t}</a>`;
-const avisoAch=()=>{const n=Object.keys(RG).length,a=Object.values(RG).filter(r=>r[5]).length;return `Indício para a conversa, não conclusão: cada achado sai de uma regra fixa aplicada ao banco. O dono avaliou achados de ${a} das ${n} regras na amostra do projeto antigo; a amostra do Atlas é a do portão desta fase. O rótulo ao lado do valor diz de que tipo ele é; valores de tipos diferentes não se somam. “Sem dado” quer dizer que a regra não pôde decidir, não que não há achado.`};
+const avisoAch=()=>{const n=Object.keys(RG).length,a=Object.values(RG).filter(r=>r[5]).length;return `Indício para a conversa, não conclusão: cada achado sai de uma regra fixa aplicada ao banco. O autor avaliou achados de ${a} das ${n} regras na amostra do projeto antigo; a amostra do Atlas é a do portão desta fase. O rótulo ao lado do valor diz de que tipo ele é; valores de tipos diferentes não se somam. “Sem dado” quer dizer que a regra não pôde decidir, não que não há achado.`};
 function bAchados(){const A=F.achados;if(!A)return'';const nm=B.ent[cur.nivel][cur.id].n,L=A.l,S=A.sd,H=A.hosp||[],nh=H.reduce((a,h)=>a+h[1],0);
  const it=a=>{const t=a[2].startsWith(nm+': ')?a[2].slice(nm.length+2):a[2],c=a[5];
   return `<div class="ach"><div class="ah"><span>${rgn(a[0])}</span>${a[3]!=null?`<span class="n">${selo(a[4])} ${rs_(a[3])}</span>`:''}</div><div>${esc(mai(t))}</div>${c?`<div class="sm">Conta: ${esc(c[0])}: ${c[1].map(x=>nf(x,2)).join(' × ')}${c[2]!==1?' ÷ '+int(c[2]):''} = ${rs_(a[3])}.</div>`:''}</div>`};
@@ -709,7 +704,7 @@ function bSintese(){const S=F.sintese;if(!S)return'';if(!S.nd.length)return bSin
    +sL('Dinheiro em jogo',S.din.length?din(S.din)+`<div class="sm">${sNt}</div>`:nada('Nenhum achado neste hospital.'))
    +sL('Prazos',prazos+S.prg.map(g=>`<div class="spg">contrato <span class="nw">${esc(g[0])}</span>: o programa vale até ${dt(g[2])} e o contrato acaba antes, em ${dt(g[1])} <span class="sm">(regra I10)</span></div>`).join(''))
    +sL('Programas',S.prog.length?tb([['Programa'],['Cumpre',1],['Não cumpre',1],['Não dá para dizer',1]],S.prog.map(p=>[esc((PG[p[0]]||{}).sigla||p[0]),int(p[1]),int(p[2]),int(p[3])]))+`<div class="sm">Requisitos de cada programa, contra o cadastro deste banco. ${vai('programas','Ver os requisitos')}.</div>`:nada('Sem requisitos avaliados.'))
-   +sL('Oportunidades',S.op?`piso ${rs_(S.op[0])} · teto ${rs_(S.op[1])} por mês, na comparação com ${pl(S.op[2],'par indicado','pares indicados')} pelo dono. Cálculo do agente, não previsão de receita. ${vai('oport','Ver a conta')}.`:nada('Sem comparação: o dono não indicou pares para este hospital.'))
+   +sL('Oportunidades',S.op?`piso ${rs_(S.op[0])} · teto ${rs_(S.op[1])} por mês, na comparação com ${pl(S.op[2],'par indicado','pares indicados')} pelo autor. Cálculo do agente, não previsão de receita. ${vai('oport','Ver a conta')}.`:nada('Sem comparação: o autor não indicou pares para este hospital.'))
    +sL('O que o banco não diz',`${pl(S.nd[0],'caso','casos')} em que uma regra de achado não pôde decidir · ${pl(S.nd[1],'lacuna','lacunas')} de leitura nos contratos vigentes · ${pl(S.nd[2],'requisito','requisitos')} de programa que o cadastro não responde.`);
   num=`${pl(na,'achado','achados')} · ${pl(S.prz.length,'contrato perto do fim','contratos perto do fim')} · ${S.op?'piso '+rs_(S.op[0])+' por mês':'sem comparação'}`}
  else{r={i:I,nh:S.nh,din:dinr,dh:[S.dh.length,S.dh.reduce((a,z)=>a+z[1],0)],prz:przr,nd:S.nd};
@@ -751,7 +746,7 @@ function telaAch(p){const r=p.join('/'),vai=()=>{achS=NIV.includes(p[1])&&B.ent[
   $('#tr').innerHTML=(achS?trilha(achS.nivel,achS.id):[{nivel:'estado',id:'PR'}]).map(x=>`<a data-go="${x.nivel}/${x.id}">${esc(rot(x.nivel,x.id))}</a>`).join('<span>›</span>')+'<span>›</span><b>Achados</b>';
   desAch();window.ATLAS_PRONTO=r};
  window.ATLAS_PRONTO=null;if(window.ATLAS_ACHADOS)return vai();
- const s=document.createElement('script');s.src='dados/achados.js';s.onload=()=>{s.remove();vai()};s.onerror=()=>{s.remove();window.ATLAS_ERROS.push('sem arquivo: achados');$('#pn').style.display='none';$('#ach').style.display='';$('#ach').innerHTML='<div class="erro">O arquivo dos achados não foi encontrado.</div>';window.ATLAS_PRONTO=r};document.head.appendChild(s)}
+ const s=document.createElement('script');s.src='dados/achados.js?v=f96fbd4d98';s.onload=()=>{s.remove();vai()};s.onerror=()=>{s.remove();window.ATLAS_ERROS.push('sem arquivo: achados');$('#pn').style.display='none';$('#ach').style.display='';$('#ach').innerHTML='<div class="erro">O arquivo dos achados não foi encontrado.</div>';window.ATLAS_PRONTO=r};document.head.appendChild(s)}
 
 function ficha(){const {nivel,id}=cur,e=B.ent[nivel][id],T=trilha(nivel,id);let m='';
  if(nivel==='hospital'){const mu=T[3],rs=T[2];m=`${esc(B.ent.municipio[mu.id].n)} · ${esc(rs.id)}ª RS · CNES ${esc(id)} · ${esc(e.nat||'natureza não informada')}, gestão ${esc(e.ges||'não informada')} · CNES atualizado ${dt(e.atu)||'sem data'}`}
@@ -820,7 +815,7 @@ function abaX(a,base){const k=sus?'s':'t',dh=k_=>!sus||B.ent.hospital[k_].ls>0,m
    cfx=(k,f)=>L.filter(c=>fx(c,k)===f).length,tfx=k=>L.filter(c=>fx(c,k)).length,mfx=(c,k)=>fx(c,k)?`<span style="color:${CFX[fx(c,k)]}">${NFX[fx(c,k)]}</span>`:'—';
   return {n:L.length,s:[cfx('e','a'),cfx('e','n'),tfx('e'),cfx('u','a'),tfx('u')].join(';'),H:[['Hospital'],...P.map(p=>[curto(p,'hospital'),1,p]),['Faixa da urgência'],['Faixa das eletivas']],
    R:L.map(c=>({go:'hospital/'+c,v:[B.ent.hospital[c].n,...P.map(p=>V('hospital',c,p)),fx(c,'u')||'',fx(c,'e')||''],h:[nome(c)+(B.ent.hospital[c].mp!=null?`<div class="sm" style="color:#fbbf24">contrato começou em ${dt(B.ent.hospital[c].mp)}, depois da produção: fora da razão</div>`:''),...P.map(p=>fv(p,V('hospital',c,p))),mfx(c,'u'),mfx(c,'e')]})),
-   nota:`Hospitais com programação lida no contrato da SESA. Programado: quantidade mensal escrita no contrato; produzido ÷ programado: média mensal produzida em 12 meses dividida pela programação. Faixas com os cortes do filtro de produção do painel antigo (decisão do dono de 30/11/2026), calculadas no banco: eletivas abaixo de 70% da meta em ${cfx('e','a')} de ${tfx('e')} hospitais e na meta ou acima em ${cfx('e','n')}; urgência abaixo de 70% da meta em ${cfx('u','a')} de ${tfx('u')}. Hospital cujo contrato começou depois do período da produção fica fora da razão e sem faixa (decisão do dono de 30/11/2026). O filtro de natureza não se aplica a esta aba.`}}
+   nota:`Hospitais com programação lida no contrato da SESA. Programado: quantidade mensal escrita no contrato; produzido ÷ programado: média mensal produzida em 12 meses dividida pela programação. Faixas com os cortes do filtro de produção do painel antigo (critério do Atlas desde 30/11/2026), calculadas no banco: eletivas abaixo de 70% da meta em ${cfx('e','a')} de ${tfx('e')} hospitais e na meta ou acima em ${cfx('e','n')}; urgência abaixo de 70% da meta em ${cfx('u','a')} de ${tfx('u')}. Hospital cujo contrato começou depois do período da produção fica fora da razão e sem faixa (critério do Atlas desde 30/11/2026). O filtro de natureza não se aplica a esta aba.`}}
  if(a==='ctr'){const T=(F&&F.tab_contratos)||{linhas:[],tot:null},L=T.linhas.filter(r=>dh(r[0])),t=T.tot?T.tot[k]:[[0,0],[0,0],[0,0]];
   return {n:L.length,s:t.map(x=>x[1]).join(';'),H:[['Hospital'],['Grupo'],['Órgão, tipo e número'],['R$ por mês',1],['Fim',1]],
    R:L.map(r=>({go:'hospital/'+r[0],v:[B.ent.hospital[r[0]].n,r[1],r[2]||'',r[5],r[6]||''],h:[nome(r[0]),NGRUPO[r[1]]+(r[8]?' · consórcio':''),`${r[7]?`<a href="${esc(r[7])}" target="_blank" rel="noopener" style="color:var(--ac)">${esc(r[2]||'órgão não informado')}</a>`:esc(r[2]||'órgão não informado')}<div class="sm">${esc(r[4]||'')}${r[3]?' · nº '+esc(r[3]):''}</div>`,r[5]!=null?'R$\u00a0'+int(r[5]):'sem valor',(dt(r[6])||'—')+(r[9]?`<div class="sm ad" style="color:#fbbf24" title="Termo aditivo lido e conferido com o PNCP prorroga até ${dt(r[9])}; a ficha mostra o fim do GMS (regra V4).">aditivo até ${dt(r[9])}</div>`:'')]})),
@@ -853,7 +848,7 @@ function tabela(){const {nivel,id}=cur,i=NIV.indexOf(nivel),abas=nivel==='hospit
 
 function render(){const {nivel,id}=cur;document.title='Atlas PR · '+rot(nivel,id);
  $('#sub').textContent=`banco ${B.banco} · contratos vigentes em ${dt(B.data_referencia)} · internações de ${dt(B.sih[0])} a ${dt(B.sih[1])} · o valor mensal é o contratado, não o pago · clique no mapa, numa linha da tabela ou num indicador`;
- {const a=B.aviso_adit,e=$('#avad');if(a&&a.n){e.style.display='';e.title='Regra V4, mantida pelo dono (decisões 57 e 65): vale o fim que está no GMS. Os contratos têm o aviso "aditivo até" na ficha do hospital e na aba Contratos na soma.';
+ {const a=B.aviso_adit,e=$('#avad');if(a&&a.n){e.style.display='';e.title='Regra V4, critério do Atlas: vale o fim que está no GMS. Os contratos têm o aviso "aditivo até" na ficha do hospital e na aba Contratos na soma.';
   e.textContent='Atenção: saem da soma, se o GMS não for atualizado, '+a.grupos.map(g=>`${int(g[1])} ${g[1]===1?'contrato':'contratos'} em ${dt(g[0])} (R$\u00a0${int(g[2])} por mês)`).join(' e ')+`. Em todos há termo aditivo lido até ${dt(a.ate)}; o fim no GMS é anterior.`}else e.style.display='none'}
  $('#tr').innerHTML=trilha(nivel,id).map((p,i,a)=>i===a.length-1?`<b>${esc(rot(p.nivel,p.id))}</b>`:`<a data-go="${p.nivel}/${p.id}">${esc(rot(p.nivel,p.id))}</a>`).join('<span>›</span>');
  $('#pn').style.display='';$('#ach').style.display='none';if(B.achados_n)$('#lkA').textContent=`Achados (${int(B.achados_n[0])})`;
@@ -863,7 +858,7 @@ function render(){const {nivel,id}=cur;document.title='Atlas PR · '+rot(nivel,i
 function rota(){const p=decodeURIComponent(location.hash.replace(/^#/,'')).split('/');if(p[0]==='achados'&&B.regras)return telaAch(p);let nivel=p[0],id=p[1];if(!NIV.includes(nivel)||!B.ent[nivel][id]){nivel='estado';id='PR'}
  sus=p[2]!=='todos';cur={nivel,id};window.ATLAS_PRONTO=null;carregar(nivel,id,f=>{if(cur.nivel!==nivel||cur.id!==id)return;F=f;if(!f)window.ATLAS_ERROS.push('sem arquivo: '+nivel+'/'+id);render()})}
 
-document.body.addEventListener('click',()=>{}); // iPhone: sem um ouvinte abaixo do documento, o toque no mapa não vira clique (decisão 134)
+document.body.addEventListener('click',()=>{}); 
 document.addEventListener('click',ev=>{const t=ev.target;if(t.closest('a[href]'))return;
  const ac=t.closest('[data-ach]');if(ac){location.hash='#achados'+(ac.dataset.ach?'/'+ac.dataset.ach:'');return}
  const es=t.closest('tr[data-esp]');if(es){espAberta=espAberta===es.dataset.esp?null:es.dataset.esp;tabela();return}
@@ -883,11 +878,10 @@ const ROTAS={};(()=>{let o='';NIV.slice(1).forEach(n=>Object.keys(B.ent[n]).forE
 $('#busca').addEventListener('change',e=>{const r=ROTAS[e.target.value];if(r){const [n,i]=r.split('/');e.target.value='';ir(n,i)}});
 window.addEventListener('error',e=>window.ATLAS_ERROS.push(String(e.message)));
 window.addEventListener('hashchange',rota);rota();
-</script><script>/* Protótipo do piloto 236 (laboratório): reorganiza a ficha lateral do painel do dia do Atlas
-   sem recalcular nenhum número. Só move a visibilidade dos blocos que o próprio painel já desenhou.
-   Ideias: B1 (três camadas), B2 (pílulas -> grupos), A2 (ficha não repete o topo), C5 (cabeçalho preso, enxuto). */
+</script><script>
+
 (function () {
-  // Grupos por chave de bloco (id "b_<chave>"); chave desconhecida cai em "Contexto" e é registrada.
+  
   const GRUPOS = [
     ['resumo', 'Resumo', ['sintese']],
     ['estrutura', 'Estrutura', ['g0', 'leitosm', 'equipe', 'hab', 'equipam', 'servicos']],
@@ -899,8 +893,8 @@ window.addEventListener('hashchange',rota);rota();
   ];
   const DE = {};
   GRUPOS.forEach(([g, , ks]) => ks.forEach(k => DE[k] = g));
-  // Blocos que não abrem sozinhos ao trocar de grupo (muito longos: camada de detalhe/auditoria)
-  const LONGO = 40; // linhas de tabela
+  
+  const LONGO = 40; 
   let ativo = 'resumo';
   const LOG = window.PROTO236 = {renders: 0, desconhecidos: [], situacao: null, grupos: {}};
 
@@ -928,7 +922,7 @@ window.addEventListener('hashchange',rota);rota();
     });
     LOG.grupos = Object.fromEntries(Object.entries(por).map(([g, l]) => [g, l.map(d => d.id)]));
 
-    // A2: "Situação" repete os cartões do topo. Só esconde se todo número dela estiver no topo; senão deixa e registra.
+    
     const sit = [...det.querySelectorAll('#b_sintese .sn')].find(e => /^SITUAÇÃO/i.test(e.innerText.trim()));
     const kpis = (document.querySelector('#kpis') || {innerText: ''}).innerText.replace(/\s+/g, ' ');
     if (sit) {
@@ -937,14 +931,14 @@ window.addEventListener('hashchange',rota);rota();
       LOG.situacao = {numeros: nums.length, fora_do_topo: fora};
       if (!fora.length) sit.classList.add('p236-oculta');
       else {
-        // Parte repete o topo (com outro arredondamento) e parte não: vai para o fim do Resumo, abaixo do que pede ação
+        
         sit.classList.add('p236-parcial');
         const fim = sit.parentElement.querySelector(':scope>.sm');
         sit.parentElement.insertBefore(sit, fim);
       }
     }
 
-    // B2: troca as pílulas por uma linha de grupos com contagem e marca de alerta
+    
     const at = cab.querySelector('.at');
     if (at) at.classList.add('p236-oculta');
     const nav = document.createElement('div');
@@ -983,29 +977,28 @@ window.addEventListener('hashchange',rota);rota();
     det.scrollTop = 0;
   }
 
-  // O painel redesenha #det a cada navegação: reaplica quando o conteúdo muda
+  
   function ligar() {
     const det = document.querySelector('#det');
     if (!det) return setTimeout(ligar, 100);
     new MutationObserver(() => { if (det.dataset.p236 !== '1') aplicar(); }).observe(det, {childList: true});
     aplicar();
   }
-  // innerHTML novo não carrega o data-p236 antigo? carrega (é atributo do #det): zera quando o filho .cab muda
+  
   const zerar = new MutationObserver(ms => { const det = document.querySelector('#det'); if (det && ms.some(m => [...m.addedNodes].some(n => n.classList && n.classList.contains('cab')))) { det.dataset.p236 = ''; aplicar(); } });
   document.addEventListener('DOMContentLoaded', () => { ligar(); const det = document.querySelector('#det'); if (det) zerar.observe(det, {childList: true}); });
 })();
-</script><script>/* Protótipo 236, versão completa: aplica, por cima do proto.js (B1, B2, A2, C5), as outras ideias do README.
-   Regra: não recalcula número do banco. Só reorganiza, embrulha e estiliza o que o painel já desenhou.
-   Exceção marcada: "em N dias" nos prazos (B4) é diferença entre duas datas que já estão na tela; leva a classe p236-der. */
+</script><script>
+
 (function () {
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const LOG = window.PROTO236B = {aplicado: 0, sem_dado: {}, prazos: [], erros: []};
 
-  // ---------- uma vez por página ----------
+  
   function topoUmaVez() {
     if (document.body.dataset.p236b) return;
     document.body.dataset.p236b = '1';
-    // A5: avisos e metadados num só lugar recolhível
+    
     const av = $('#avad'), sub = $('#sub');
     const box = document.createElement('details');
     box.className = 'p236-avisos';
@@ -1015,7 +1008,7 @@ window.addEventListener('hashchange',rota);rota();
     if (sub) box.appendChild(sub);
     const h1 = $('h1');
     h1.insertAdjacentElement('afterend', box);
-    // A3: filtros e legenda dentro do mapa
+    
     const card = $('#map') && $('#map').parentElement;
     if (card) {
       card.classList.add('p236-mapcard');
@@ -1026,13 +1019,13 @@ window.addEventListener('hashchange',rota);rota();
     }
   }
 
-  // ---------- a cada navegação ----------
+  
   function regraLegivel(root) {
-    // B6: código de regra (I8) sai do texto visível e vai para a dica; o texto continua no DOM
+    
     $$('b', root).forEach(b => {
       if (/^I\d{1,2}$/.test(b.textContent.trim()) && !b.classList.contains('p236-cod')) {
         b.classList.add('p236-cod');
-        // o espaço depois do código também some da vista (vira um span escondido; o texto continua igual)
+        
         const nx = b.nextSibling;
         if (nx && nx.nodeType === 3 && /^\s/.test(nx.nodeValue)) {
           const sp = document.createElement('span'); sp.className = 'p236-cod'; sp.textContent = nx.nodeValue[0];
@@ -1045,7 +1038,7 @@ window.addEventListener('hashchange',rota);rota();
   }
 
   function situacaoEmGrade(sn) {
-    // B3: cada trecho separado por " · " vira uma célula; o primeiro número do trecho fica grande
+    
     $$(':scope>.sv>div', sn).forEach(div => {
       if (div.dataset.p236) return;
       div.dataset.p236 = '1';
@@ -1064,7 +1057,7 @@ window.addEventListener('hashchange',rota);rota();
   }
 
   function prazosLinha(sn) {
-    // B4: barra que enche à medida que o fim se aproxima (janela de 183 dias da regra I8); laranja se faltam 30 dias ou menos
+    
     const ref = dataRef();
     if (!ref) return;
     $$('.spz', sn).forEach(z => {
@@ -1085,7 +1078,7 @@ window.addEventListener('hashchange',rota);rota();
   }
 
   function ordenarResumo() {
-    // B7: o Resumo começa pelo que pede ação
+    
     const sint = $('#b_sintese');
     if (!sint || sint.dataset.p236o) return;
     sint.dataset.p236o = '1';
@@ -1104,7 +1097,7 @@ window.addEventListener('hashchange',rota);rota();
   }
 
   function semDado() {
-    // B5: em cada grupo, os blocos que só dizem que não há dado viram uma linha no fim
+    
     const det = $('#det');
     const vazios = $$(':scope>details.b', det).filter(d => {
       const sm = $(':scope>summary', d);
@@ -1126,18 +1119,18 @@ window.addEventListener('hashchange',rota);rota();
   }
 
   function notasDoTopo() {
-    // A1: a nota longa de um grupo de cartões (.ka) sai da faixa e vira dica do grupo; o texto fica no DOM
+    
     $$('#kpis .ka').forEach(k => { if (!k.dataset.p236) { k.dataset.p236 = '1'; k.classList.add('p236-oculta'); const g = k.closest('.kg'); g.title = k.textContent.trim(); g.classList.add('p236-temnota'); } });
   }
 
   function barrasMeta() {
-    // C4: produzido ÷ programado em barra, com a marca de 100%
+    
     const alvo = [...$$('#kpis .kpi'), ...$$('#det #b_g3 .ir')].filter(e => /produzido ÷ programado|realizado|produzid[oa]s? ÷/i.test(e.textContent) && /%/.test(e.textContent));
     alvo.forEach(e => {
       if ($('.p236-meta', e)) return;
       const v = parseFloat(e.dataset.v);
       if (!isFinite(v)) return;
-      const pct = v > 5 ? v : v * 100; // data-v pode vir em fração ou em %
+      const pct = v > 5 ? v : v * 100; 
       const b = document.createElement('div');
       b.className = 'p236-der p236-meta';
       b.title = 'barra até 200%; a marca é 100% (o programado)';
@@ -1147,17 +1140,17 @@ window.addEventListener('hashchange',rota);rota();
   }
 
   function mapa() {
-    // C2: laranja da bolha vira violeta (laranja fica só para alerta)
+    
     const svg = $('#map');
     if (!svg) return;
-    // C3 (regionais em cinza) retirado a pedido do dono em 10/12/2026 ("o mapa ficou sem cor"): o mapa mantém as cores do Atlas
+    
     $$('circle.hp[fill="#f59e0b"]', svg).forEach(c => c.setAttribute('fill', '#a78bfa'));
     $$('#leg .dot').forEach(d => { if (/245, 158, 11|#f59e0b/i.test(d.style.background)) d.style.background = '#a78bfa'; });
   }
 
-  // C2 corrigida (dono, 12/12/2026: "1"): só o selo de TIPO DE VALOR fica neutro (verde lia como "ok");
-  // selos de situação e alerta (cumpre, confere, auditado, não cumpre, rescindido, parcial...) voltam à cor do Atlas.
-  // A lista é a ACH_T do Atlas (molde.html): os únicos selos que dizem o tipo de valor.
+  
+  
+  
   const TIPO_VALOR = ['contratado', 'orçamento FUNEAS', 'tabela SUS', 'teto', 'estimativa'];
   function selos() {
     $$('.st:not([data-p236s])').forEach(s => { s.dataset.p236s = '1'; if (TIPO_VALOR.includes(s.textContent.trim())) s.classList.add('p236-tipov'); });
@@ -1165,10 +1158,10 @@ window.addEventListener('hashchange',rota);rota();
 
   function aplicar() {
     const det = $('#det');
-    if (!det || det.dataset.p236 !== '1') return; // espera o proto.js agrupar
+    if (!det || det.dataset.p236 !== '1') return; 
     topoUmaVez();
     const nivel = String(window.ATLAS_PRONTO).split('/')[0];
-    document.body.classList.toggle('p236-hosp', nivel === 'hospital'); // A4
+    document.body.classList.toggle('p236-hosp', nivel === 'hospital'); 
     const sint = $('#b_sintese');
     if (sint && !sint.dataset.p236o) {
       try { ordenarResumo(); regraLegivel(det); semDado(); LOG.aplicado++; } catch (e) { LOG.erros.push(String(e)); }
@@ -1179,12 +1172,8 @@ window.addEventListener('hashchange',rota);rota();
   }
   setInterval(aplicar, 150);
 })();
-</script><script>/* Protótipo 237 aplicado por cima do completo do 236: os 17 gráficos escolhidos pelo dono em 11/12/2026 (P1 a P17).
-   Regra: não recalcula número do banco. Cada gráfico lê o texto que o painel já escreveu no próprio bloco.
-   Tudo o que o protótipo acrescenta leva a classe p236-der (fica fora da conferência de texto do 236);
-   número que não está escrito no bloco (dias até o fim, soma de linhas, variação) vai num span p237-conta
-   com a conta nos atributos, para o conferir3.py refazer. A tabela original continua no bloco; quando o
-   gráfico a substitui na leitura, ela fica atrás do botão "ver tabela". */
+</script><script>
+
 (function () {
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const LOG = window.PROTO237 = {aplicado: 0, por_rota: {}, erros: []};
@@ -1219,7 +1208,7 @@ window.addEventListener('hashchange',rota);rota();
     tabelas[0].parentNode.insertBefore(bt, tabelas[0]);
   }
 
-  // ---------- P1: indicador contra os pares ----------
+  
   function p1() {
     $$('#b_g2 .ir, #b_g3 .ir, #b_g4 .ir').forEach(r => {
       if ($('.p237-rp', r)) return;
@@ -1238,7 +1227,7 @@ window.addEventListener('hashchange',rota);rota();
     });
   }
 
-  // ---------- P2: contratado × produzido (verde se ≥ 100%, âmbar se abaixo) ----------
+  
   function p2() {
     const t = $('#b_meta table');
     if (!t || t.dataset.p237) return;
@@ -1251,7 +1240,7 @@ window.addEventListener('hashchange',rota);rota();
     });
   }
 
-  // ---------- P3: internações por mês: linha da média, maior e menor mês ----------
+  
   function p3() {
     const b = $('#b_serie'), bars = b && $('.bars', b);
     if (!bars || bars.dataset.p237) return;
@@ -1260,7 +1249,7 @@ window.addEventListener('hashchange',rota);rota();
     if (!isFinite(med) || !cols.length) return;
     bars.dataset.p237 = '1';
     const vs = cols.map(c => num(tx($('span', c)))), hs = cols.map(c => parseFloat(c.style.height));
-    // eixo começa em 80% do menor mês (como na galeria aprovada); a altura das colunas muda, o texto não
+    
     const mx = Math.max(...vs), mn = Math.min(...vs), base = mn * 0.8, H = Math.max(...hs) || 76;
     const k = H / (mx - base || 1);
     cols.forEach((c, i) => { c.style.height = Math.max(3, (vs[i] - base) * k).toFixed(1) + 'px'; if (vs[i] === mx) c.classList.add('p237-alto'); if (vs[i] === mn) c.classList.add('p237-baixo'); });
@@ -1276,7 +1265,7 @@ window.addEventListener('hashchange',rota);rota();
     bars.parentNode.insertBefore(nt, bars.nextSibling && bars.nextSibling.nextSibling);
   }
 
-  // ---------- P4: perfil das internações em barra de 100% ----------
+  
   const PAL = ['#1e4e8c', '#3b6ea8', '#6a9bd1', '#a3c4ea', '#64748b', '#94a3b8', '#475569', '#cbd5e1'];
   function p4() {
     const b = $('#b_perfil'), t = b && $('table', b);
@@ -1292,7 +1281,7 @@ window.addEventListener('hashchange',rota);rota();
     novo(b, t, '<div class="p237-pilha">' + seg + '</div>', 'perfil');
   }
 
-  // ---------- P5: de onde vêm os pacientes ----------
+  
   function p5() {
     const b = $('#b_origem'), t = b && $('table', b);
     if (!t || b.dataset.p237) return;
@@ -1305,7 +1294,7 @@ window.addEventListener('hashchange',rota);rota();
     esconderTabela(b, [t]);
   }
 
-  // ---------- P6: contratos numa linha do tempo ----------
+  
   function p6() {
     const b = $('#b_contratos');
     if (!b || b.dataset.p237) return;
@@ -1339,7 +1328,7 @@ window.addEventListener('hashchange',rota);rota();
       itens.sort((a, b) => a.fim - b.fim).map(i => {
         const w = Math.max(1.2, Math.min(100, xp(i.fim)));
         const dd = conta(br(i.d), 'dias', {fim: i.fims, ref: ref.s});
-        const wl = i.adf ? Math.min(100, xp(i.adf)) : w; // o rótulo vai depois da extensão do aditivo
+        const wl = i.adf ? Math.min(100, xp(i.adf)) : w; 
         const rot = '<em style="' + (wl > 55 ? 'right:' + (100 - wl).toFixed(1) + '%;margin-right:5px' : 'left:' + wl.toFixed(1) + '%;margin-left:5px') + '">' + E(i.fims) + ' · ' + dd + ' dias</em>';
         const ext = i.adf ? '<b class="p237-adt" style="left:' + w.toFixed(1) + '%;width:' + Math.max(0, Math.min(100, xp(i.adf)) - w).toFixed(1) + '%" title="aditivo lido e conferido até ' + E(i.adt) + '; a ficha usa o fim do GMS (regra V4)"></b>' : '';
         return '<div class="p237-tl' + (i.d <= 30 ? ' perto' : '') + '"><span>' + E(i.org.replace(/^MUNICÍPIO DE /, '')) + '<small>' + E(i.tipo) + (i.adt ? ' · <span class="p237-adtx">aditivo até ' + E(i.adt) + '</span>' : '') + '</small></span><span class="p237-tlt"><i class="' + (i.fora ? 'forasoma' : i.est ? 'est' : 'mun') + '" style="width:' + w.toFixed(1) + '%"></i>' + ext + rot + '</span><span class="p237-v">' + E(i.val) + '</span></div>';
@@ -1348,7 +1337,7 @@ window.addEventListener('hashchange',rota);rota();
     esconderTabela(b, [soma]);
   }
 
-  // ---------- P7: dinheiro do contrato da SESA por componente e fonte ----------
+  
   function p7() {
     const b = $('#b_dinheiro');
     if (!b || b.dataset.p237) return;
@@ -1371,7 +1360,7 @@ window.addEventListener('hashchange',rota);rota();
     });
   }
 
-  // ---------- P8: programas, cumpre / não cumpre / não dá para dizer ----------
+  
   function p8() {
     $$('#b_sintese table, #b_programas table').forEach(t => {
       if (t.dataset.p237) return;
@@ -1379,7 +1368,7 @@ window.addEventListener('hashchange',rota);rota();
       const ic = h.indexOf('Cumpre'), inc = h.indexOf('Não cumpre'), ind = h.indexOf('Não dá para dizer');
       if (ic < 0 || inc < 0 || ind < 0) return;
       t.dataset.p237 = '1';
-      if ($('.rqb, .bar, .emp', t)) return; // já tem barra no Atlas
+      if ($('.rqb, .bar, .emp', t)) return; 
       const th = linhas(t)[0];
       [[ic, 'ok'], [inc, 'ab'], [ind, 'nd']].forEach(([k, cl]) => th[k].classList.add('p237-th-' + cl));
       linhas(t).slice(1).forEach(c => {
@@ -1395,7 +1384,7 @@ window.addEventListener('hashchange',rota);rota();
     });
   }
 
-  // ---------- P9 e P10: halteres antes → agora ----------
+  
   function halteres(b, t, ca, cb, ra, rb, nome) {
     const L = linhas(t).slice(1).filter(c => !/^todos|^total/i.test(tx(c[0])) && isFinite(num(tx(c[ca]))) && isFinite(num(tx(c[cb]))));
     if (!L.length) return false;
@@ -1427,7 +1416,7 @@ window.addEventListener('hashchange',rota);rota();
     if (ia > 0) halteres(b, t, ia, ia + 1, 'SUS ' + (h[ia].match(/\d\d\/\d{4}/) || [''])[0], 'SUS ' + (h[ia + 1].match(/\d\d\/\d{4}/) || [''])[0], 'leitos');
   }
 
-  // ---------- P11: partos e cesáreas ----------
+  
   function p11() {
     const b = $('#b_partos'), t = b && $('table', b);
     if (!t || b.dataset.p237) return;
@@ -1440,7 +1429,7 @@ window.addEventListener('hashchange',rota);rota();
     esconderTabela(b, [t]);
   }
 
-  // ---------- P12: área de influência ----------
+  
   function p12() {
     const b = $('#b_influ');
     if (!b || b.dataset.p237) return;
@@ -1458,10 +1447,10 @@ window.addEventListener('hashchange',rota);rota();
     esconderTabela(b, [t]);
   }
 
-  // ---------- P13: para onde vão os moradores ----------
-  // Revisto em 12/12/2026 (dono: "as cores ... estao iguais, dificultando a interpretacao"): cada destino ganha tom próprio,
-  // alternando claro e escuro para a divisa aparecer, e um número de ordem que se repete na tabela (a cor sozinha não basta).
-  // Família laranja = hospital fora do nível; azul = dentro; cinza = "outros".
+  
+  
+  
+  
   function p13() {
     const b = $('#b_destino');
     if (!b || b.dataset.p237) return;
@@ -1471,8 +1460,8 @@ window.addEventListener('hashchange',rota);rota();
     if (ip < 0) return;
     b.dataset.p237 = '1';
     const foraN = new Set(ts.slice(1).flatMap(x => linhas(x).slice(1).map(c => tx(c[0]))));
-    // paleta revista (dono, 12/12/2026: "a paleta ... esta feia"): rampa âmbar (HSL 24°, 68%, luz de 38% a 76%) do maior para o menor destino fora,
-    // rampa azul para dentro, cinza para outros; segmentos separados por um vão escuro de 2 px
+    
+    
     const azul = ['#2f5f93', '#366eab', '#3d7dc2', '#548dc9', '#6c9cd0', '#7fa9d7', '#92b6dd', '#a2c1e2'];
     const lar = ['#a3541f', '#bc6124', '#d66e29', '#db8043', '#e0915c', '#e49f72', '#e8ae87', '#ebb998'];
     const claro = c => { const n = parseInt(c.slice(1), 16), r = n >> 16, g = n >> 8 & 255, bl = n & 255; return .299 * r + .587 * g + .114 * bl > 140; };
@@ -1493,7 +1482,7 @@ window.addEventListener('hashchange',rota);rota();
     novo(b, t, '<div class="p237-pilha alta">' + seg + '</div><div class="p237-nota p237-fixo">O número no segmento é a linha da tabela abaixo. Tons quentes: hospital fora ' + onde + ' (mais forte = mais internações); azul: dentro; cinza: outros.</div>', 'destino');
   }
 
-  // ---------- P14: cirurgias eletivas dentro e fora ----------
+  
   function p14() {
     const b = $('#b_esp'), t = b && $('table', b);
     if (!t || b.dataset.p237) return;
@@ -1512,7 +1501,7 @@ window.addEventListener('hashchange',rota);rota();
     esconderTabela(b, [t], 'ver tabela com os destinos');
   }
 
-  // ---------- P15: aplicação em saúde contra o mínimo legal ----------
+  
   function p15() {
     const b = $('#b_aplica'), t = b && $('table', b);
     if (!t || b.dataset.p237) return;
@@ -1524,7 +1513,7 @@ window.addEventListener('hashchange',rota);rota();
     novo(b, t, '<div class="p237-rg"><span class="p237-tr"><i style="width:' + (x / esc * 100).toFixed(1) + '%"></i><u style="left:' + (m / esc * 100).toFixed(1) + '%"><span>mínimo ' + E(tx(mn[1])) + '</span></u></span><span class="p237-v"><b>' + E(tx(v[1])) + '</b></span></div><div class="p237-nota p237-fixo">Escala de 0 a ' + esc + '%; o traço laranja é o mínimo legal.</div>', 'aplica');
   }
 
-  // ---------- P16: emendas do município por ano ----------
+  
   function p16() {
     const b = $('#b_emendas'), t = b && $('table', b);
     if (!t || b.dataset.p237) return;
@@ -1545,7 +1534,7 @@ window.addEventListener('hashchange',rota);rota();
     esconderTabela(b, [t]);
   }
 
-  // ---------- P17: idade de cada fonte ----------
+  
   function p17() {
     const b = $('#b_sobre'), t = b && $('table', b), ref = dataRef();
     if (!t || !ref || t.dataset.p237) return;
@@ -1574,15 +1563,12 @@ window.addEventListener('hashchange',rota);rota();
   }
   setInterval(aplicar, 200);
 })();
-</script><script>/* Piloto 238: internações cirúrgicas × clínicas × obstétricas (pedido do dono em 11/12/2026), por cima do 236+237.
-   Dado novo, lido do banco do Atlas só para leitura por pilotos/238-aih-clinica-cirurgica/gerar.py (dados/proto238.js).
-   Tudo leva p236-der (fica fora da conferência de texto do 236) e p238 (conferido pelo conferir4.py contra o banco).
-   Três lugares: cartão Produção do topo; três linhas no bloco Produção com régua contra os pares; série mensal empilhada.
-   Obstetrícia separada (03.10 e 04.11), como no Perfil das internações do Atlas. */
+</script><script>
+
 (function () {
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const LOG = window.PROTO238 = {aplicado: 0, erros: [], rota: null};
-  const COR = ['#cbb994', '#4fb3a9', '#c98bb9', '#64748b']; // A2 do piloto 239: cirúrgicas em areia, fora do azul que o 237 usa para o valor deste
+  const COR = ['#cbb994', '#4fb3a9', '#c98bb9', '#64748b']; 
   const NOME = ['cirúrgicas', 'clínicas', 'obstétricas', 'outras'];
   const br = (x, c = 0) => x.toLocaleString('pt-BR', {minimumFractionDigits: c, maximumFractionDigits: c});
   const E = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
@@ -1603,7 +1589,7 @@ window.addEventListener('hashchange',rota);rota();
   const pct = (x, T) => T ? x / T * 100 : 0;
   const attrs = (o) => Object.entries(o).map(([k, v]) => 'data-' + k + '="' + E(v) + '"').join(' ');
 
-  // ---------- cartão Produção do topo ----------
+  
   function cartao(D) {
     const kg = $$('#kpis .kg').find(g => /Produção/i.test(($('.kt', g) || {}).textContent || ''));
     if (!kg || ($('.p238-kp', kg) && kg.dataset.p238 === D.chave)) return;
@@ -1618,7 +1604,7 @@ window.addEventListener('hashchange',rota);rota();
     kg.appendChild(el);
   }
 
-  // ---------- três linhas no bloco Produção, com régua contra os pares ----------
+  
   function linhas(D) {
     const g2 = $('#b_g2');
     if (!g2 || (g2.dataset.p238 === D.chave && $('.p238-ir', g2))) return;
@@ -1627,7 +1613,7 @@ window.addEventListener('hashchange',rota);rota();
     const ref = $('.ir[data-i="aih_eletiva_mes"]', g2) || $('.ir[data-i="aih_12m"]', g2);
     let ancora = ref ? (ref.nextElementSibling && ref.nextElementSibling.classList.contains('ic') ? ref.nextElementSibling : ref) : null;
     const frag = [];
-    // mesma escala nas três linhas (as parcelas se comparam entre si): o maior valor ou mediana ocupa 85% do trilho
+    
     const escala = Math.max(...[0, 1, 2].map(t => Math.max(pct(D.tot[t], D.T), D.d.p[t] ? D.d.p[t][1] : 0))) / 0.85 || 1;
     [0, 1, 2].forEach(t => {
       const P = D.d.p[t], v = pct(D.tot[t], D.T);
@@ -1652,7 +1638,7 @@ window.addEventListener('hashchange',rota);rota();
     frag.reverse().forEach(el => { if (ancora) ancora.after(el); else g2.appendChild(el); });
   }
 
-  // ---------- série mensal empilhada ----------
+  
   function serie(D) {
     let alvo = $('#b_serie'), novoBloco = false;
     if (!alvo) { alvo = $('#b_g2'); novoBloco = true; }
@@ -1695,17 +1681,8 @@ window.addEventListener('hashchange',rota);rota();
   }
   setInterval(aplicar, 200);
 })();
-</script><script>/* Piloto 239 (dono, 12/12/2026: "todos e faca uma simulacao"): seleção, disposição e apresentação, por cima do 236+237+238.
-   Regra do protótipo: não calcula número do banco. Copia (p239-copia), move de lugar, muda tamanho de letra e esconde.
-   As únicas mudanças de texto são A3 (contagem por mês sem decimal, p239-arred, com o texto original em data-orig)
-   e A4 (código de regra sai do texto e vai para o title, p239-a4, com o texto original em data-orig).
-   S1  faixa de identidade antes dos números: nome, linha do cadastro, situação (resumo do Diagnóstico), tamanho e perfil (238)
-   S2  no máximo 8 números em destaque, cada um com a referência escrita (pares ou 100% do programado); cor âmbar só abaixo de 70%
-       do programado (corte do dono, decisão 202, "4-70"); todos os números antigos ficam em "todos os números do topo"
-   S3  mapa abre colorido por "internações por mil habitantes" (uma vez; a escolha do usuário vale depois)
-   D1  topo em faixa baixa; D2 mapa e legenda cabem na janela; D3 ficha larga em todos os níveis
-   A1  três tamanhos de letra (16, 13 e 11,5 px); eixos de gráfico abaixo de 10,75 px ficam como estão
-   A4  "regra I8" e os selos de código saem do texto; o código vai para o title */
+</script><script>
+
 (function () {
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const LOG = window.PROTO239 = {aplicado: 0, erros: [], rota: null, destaques: [], s3: null};
@@ -1724,7 +1701,7 @@ window.addEventListener('hashchange',rota);rota();
     return r;
   }
 
-  // A3: contagem por mês sem decimal a partir de 10 (abaixo de 10 fica a casa decimal, senão 3,4 vira 3)
+  
   function a3(el) {
     if (!el || el.classList.contains('p239-arred')) return;
     const t = el.textContent.trim(), m = t.match(/^(\d{1,3}(?:\.\d{3})*),(\d)$/);
@@ -1737,7 +1714,7 @@ window.addEventListener('hashchange',rota);rota();
     el.title = (el.title ? el.title + ' · ' : '') + 'média exata: ' + t;
   }
 
-  // A4: código de regra fora do texto
+  
   function a4(raiz) {
     $$('.p236-cod', raiz).forEach(c => { if (c.dataset.p239) return; c.dataset.p239 = 1; const p = c.parentElement; if (p) p.title = ((p.title || '') + ' regra ' + c.textContent.trim()).trim(); });
     const tw = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT);
@@ -1754,7 +1731,7 @@ window.addEventListener('hashchange',rota);rota();
     });
   }
 
-  // A1: três tamanhos
+  
   function a1(raiz) {
     $$('*', raiz).forEach(e => {
       if (e.dataset.p239fs || e.closest('svg')) return;
@@ -1780,7 +1757,7 @@ window.addEventListener('hashchange',rota);rota();
       $('.p239-mais', T).appendChild(kpis);
     }
     const id = $('.p239-id', T), dest = $('.p239-dest', T), mais = $('.p239-mais', T);
-    // S1 identidade
+    
     const h2 = $('h2', cab), m = $('.m', cab), cj = $('#cj', cab);
     const sint = $('#b_sintese > summary');
     let sit = '';
@@ -1797,7 +1774,7 @@ window.addEventListener('hashchange',rota);rota();
     dir.appendChild(tam);
     const per = $('.p238-kp', kpis); if (per) dir.appendChild(copia(per));
     id.append(esq, dir);
-    // S2 destaques
+    
     dest.innerHTML = '';
     LOG.destaques = [];
     for (const k of CAND) {
@@ -1816,16 +1793,16 @@ window.addEventListener('hashchange',rota);rota();
       dest.appendChild(c);
       LOG.destaques.push(k);
     }
-    // a identidade subiu para o topo: na ficha o nome e a linha do cadastro ficam escondidos (p239-movido), sem sair do DOM
+    
     [h2, m, cj].forEach(e => { if (e) e.classList.add('p239-movido'); });
     const nk = $$('.kpi', kpis).length;
     $('summary', mais).textContent = 'todos os números do topo (' + nk + ')';
     return true;
   }
 
-  // Situação do Resumo (pedido do dono, 12/12/2026: "situacao poderia ficar melhor organizado e distribuido"):
-  // cada frase vira uma linha de cartões iguais (rótulo em cima, número embaixo, detalhe abaixo), na mesma grade.
-  // Só recorta o texto da frase: todo rótulo, número e detalhe é trecho literal dela (conferido no conferir.py).
+  
+  
+  
   const E = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   const NUM = /R\$\s?\d[\d.,]*|\d[\d.,]*%?/;
   function cartoes(frase) {
@@ -1837,7 +1814,7 @@ window.addEventListener('hashchange',rota);rota();
     const dp = corpo.indexOf(': ');
     if (dp > 0) { cab = corpo.slice(0, dp); corpo = corpo.slice(dp + 2); }
     const C = [];
-    // rótulo, número e detalhe saem só de recortes da própria frase (trechos literais)
+    
     const umCartao = seg => {
       seg = seg.trim();
       const m = seg.match(NUM);
@@ -1847,10 +1824,10 @@ window.addEventListener('hashchange',rota);rota();
       const v = depois.indexOf(', ');
       if (v >= 0) { det = depois.slice(v + 2); depois = depois.slice(0, v); }
       if (antes) return {rot: antes, val: m[0], det: [depois, det].filter(Boolean).join(', ')};
-      // "por mês em contratos vigentes": "por mês" vai para o detalhe
+      
       let pm = depois.match(/^(por mês) (.+)$/);
       if (pm) return {rot: pm[2], val: m[0], det: [pm[1], det].filter(Boolean).join(', ')};
-      // "leitos SUS de 104", "internações eletivas e 276 de urgência por mês": o rótulo para antes do segundo número
+      
       const n2 = depois.match(/^(.*?)\s((?:de|e)\s(?:R\$\s)?\d.*)$/);
       if (n2) return {rot: n2[1], val: m[0], det: [n2[2], det].filter(Boolean).join(', ')};
       return {rot: depois, val: m[0], det};
@@ -1862,7 +1839,7 @@ window.addEventListener('hashchange',rota);rota();
       if (v && !/%/.test(v[2].split(' ')[0])) { C.push(umCartao(v[1])); C.push(umCartao(v[2])); }
       else C.push(umCartao(seg));
     });
-    // "SESA R$ x · municípios e consórcios R$ y por mês": o "por mês" do fim vale para todos os valores em R$ da linha
+    
     const ult = C[C.length - 1];
     if (ult && /^por mês$/.test(ult.det)) C.forEach(c => { if (/^R\$/.test(c.val) && !c.det) c.det = 'por mês'; });
     return {C, notas, titulo};
@@ -1892,8 +1869,8 @@ window.addEventListener('hashchange',rota);rota();
     sv.after(box);
   }
 
-  // Linhas do mapa (dono, 12/12/2026): no município, cada linha de destino toma a cor e o número do mesmo destino
-  // no bloco "Para onde vão os moradores" (P13). A linha é casada ao hospital pela ponta (x2, y2) = centro da bolha do hospital.
+  
+  
   function linhasDestino() {
     const r = String(window.ATLAS_PRONTO);
     const svg = $('#map'); if (!svg || !r.startsWith('municipio/')) return;
@@ -1914,18 +1891,18 @@ window.addEventListener('hashchange',rota);rota();
       const c = pos[x.toFixed(1) + ',' + y.toFixed(1)], D = c && dest[c];
       if (!D) return;
       const w = parseFloat(l.getAttribute('stroke-width')) * 1.8;
-      // contorno escuro por baixo, para a linha aparecer sobre qualquer cor de regional
+      
       const k = l.cloneNode(); k.dataset.p239l = '1'; k.setAttribute('class', 'p239-lc'); k.setAttribute('stroke', '#0b1220'); k.setAttribute('stroke-opacity', '.9'); k.setAttribute('stroke-width', (w * 2.2).toFixed(2));
       l.before(k);
       l.setAttribute('stroke', D.cor); l.setAttribute('stroke-opacity', '1'); l.setAttribute('stroke-width', w.toFixed(2));
-      // número logo depois da ponta, na direção da linha; dentro da área visível; afastado dos outros números
+      
       const dx = x - x1, dy = y - y1, n = Math.hypot(dx, dy) || 1;
       let px = x + dx / n * fs * 0.9, py = y + dy / n * fs * 0.9, passo = 0;
       const dentro = () => { px = Math.min(Math.max(px, vb.x + m), vb.x + vb.width - m); py = Math.min(Math.max(py, vb.y + m), vb.y + vb.height - m * 0.3); };
       dentro();
       while (postos.some(q => Math.hypot(q[0] - px, q[1] - py) < fs * 1.05) && passo < 8) { passo++; px += (dx / n) * fs * 0.6 - (dy / n) * fs * 0.5 * (passo % 2 ? 1 : -1); py += (dy / n) * fs * 0.6 + (dx / n) * fs * 0.5 * (passo % 2 ? 1 : -1); dentro(); }
       postos.push([px, py]);
-      // selo redondo na cor do destino, com o número na cor de texto do quadradinho da tabela (claro ou escuro)
+      
       const bo = document.createElementNS(NS, 'circle');
       bo.setAttribute('cx', px.toFixed(2)); bo.setAttribute('cy', py.toFixed(2)); bo.setAttribute('r', (fs * 0.62).toFixed(2));
       bo.setAttribute('fill', D.cor); bo.setAttribute('stroke', '#0b1220'); bo.setAttribute('stroke-width', (fs * 0.12).toFixed(2)); bo.setAttribute('class', 'p239-lb'); bo.setAttribute('pointer-events', 'none');
@@ -1940,14 +1917,14 @@ window.addEventListener('hashchange',rota);rota();
     if (leg && !$('.p239-legl', leg)) { const s = document.createElement('span'); s.className = 'p239-legl p239-fixo'; s.textContent = 'linhas: cor e número do destino, como no bloco "Para onde vão os moradores"'; leg.appendChild(s); }
   }
 
-  // S3: mapa colorido por indicador, uma vez
+  
   function s3() {
     if (LOG.s3 !== null) return;
     const f = $('#fCor'); if (!f) return;
     if (!f.value && [...f.options].some(o => o.value === 'tx')) { f.value = 'tx'; f.dispatchEvent(new Event('change')); LOG.s3 = 'tx'; } else LOG.s3 = f.value || '';
   }
 
-  // D2: mapa e legenda na janela; ficha até o fim da janela
+  
   function d2() {
     const svg = $('#map'), card = svg && svg.closest('.card'), det = $('#det');
     if (!svg || !card) return;
@@ -1961,20 +1938,21 @@ window.addEventListener('hashchange',rota);rota();
     } else if (det) det.style.removeProperty('max-height');
   }
 
-  // N1 (dono, 12/12/2026: "quando clico no mapa so consigo progredir as camadas ... gostaria de uma opcao no mapa para voltar
-  // uma camada"): botão logo acima do mapa que sobe um nível (hospital -> município -> regional -> macro -> Paraná).
-  // Usa as funções do próprio Atlas (pai, rot) e preserva o filtro "/todos" do endereço.
+  
+  
+  
   function voltarCamada(r) {
     const svg = $('#map'), card = svg && svg.closest('.card');
     if (!card) return;
     let b = $('.p239-volta', card);
     const [nivel, id] = r.replace(/\/todos$/, '').split('/');
-    const p = (typeof pai === 'function' && nivel !== 'estado') ? pai(nivel, id) : null;
+    
+    const p = (typeof pai === 'function' && nivel !== 'estado' && B.ent[nivel] && B.ent[nivel][id]) ? pai(nivel, id) : null;
     if (!p) { if (b) b.remove(); return; }
     const alvo = p.nivel + '/' + p.id;
     if (b && b.dataset.alvo === alvo) return;
     if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'p239-volta';
-      // o alvo é calculado na hora do toque, a partir do endereço atual (o rótulo pode estar 250 ms atrasado)
+      
       b.addEventListener('click', ev => { ev.stopPropagation();
         const [n, i] = decodeURIComponent(location.hash.replace(/^#/, '')).replace(/\/todos$/, '').split('/');
         const q = (n && n !== 'estado' && B.ent[n] && B.ent[n][i]) ? pai(n, i) : null; if (!q) return;
@@ -1990,7 +1968,7 @@ window.addEventListener('hashchange',rota);rota();
   function aplicar() {
     try {
       const r = pronto(); if (!r) return;
-      // S3 retirado a pedido do dono (12/12/2026: tela inicial com "mapa: regionais"); a função fica, sem chamada
+      
       linhasDestino();
       voltarCamada(r);
       const kp = $('#kpis');
@@ -2015,7 +1993,7 @@ window.addEventListener('hashchange',rota);rota();
   addEventListener('resize', () => { sujo = true; });
   setInterval(aplicar, 250);
 })();
-</script><script>(function(){if(!/[?&]ficha=1/.test(location.search))return;let u='';setInterval(function(){var p=String(window.ATLAS_PRONTO);if(p!=='null'&&p!=='undefined'&&p!==u){u=p;var d=document.querySelector('#det');if(d)d.scrollIntoView({block:'start'})}},300)})();</script><script>/* Piloto 240: celular. Botão "voltar ao topo" e, ao trocar de aba da ficha, a ficha sobe até as abas (no celular a página é longa). */
+</script><script>(function(){if(!/[?&]ficha=1/.test(location.search))return;let u='';setInterval(function(){var p=String(window.ATLAS_PRONTO);if(p!=='null'&&p!=='undefined'&&p!==u){u=p;var d=document.querySelector('#det');if(d)d.scrollIntoView({block:'start'})}},300)})();</script><script> 
 (function () {
   const LOG = window.PROTO240 = {aplicado: 0, erros: []};
   const cel = () => innerWidth <= 700;
@@ -2034,14 +2012,14 @@ window.addEventListener('hashchange',rota);rota();
       bt.scrollIntoView({block: 'nearest', inline: 'center'});
     }, 30);
   });
-  // busca: no celular o texto de ajuda completo não cabe e aparece cortado
+  
   const bu = document.querySelector('#busca');
   if (bu) { const longo = bu.placeholder, curto = 'buscar hospital ou lugar';
     const ph = () => { bu.placeholder = cel() ? curto : longo; }; ph(); addEventListener('resize', ph); }
-  // Sobreposição vista no aparelho (dono, 12/12/2026, foto do Android): enquanto o arquivo grande carrega, o Chrome do
-  // celular ainda mede a janela com 980 px; a camada 239 (D2) então prende a altura da ficha (max-height inline !important)
-  // e do mapa, para tela de mesa. Quando a janela vira ~400 px, a ficha continua presa e o conteúdo vaza por cima do mapa.
-  // No celular, solta essas alturas sempre que alguém as aplicar.
+  
+  
+  
+  
   const soltar = () => {
     if (!cel()) return;
     const d = document.querySelector('#det'), m = document.querySelector('#map');
@@ -2054,8 +2032,8 @@ window.addEventListener('hashchange',rota);rota();
   vigia(); addEventListener('resize', soltar); addEventListener('load', soltar);
   LOG.soltar = soltar;
 
-  // Mapa no celular (dono, 12/12/2026: "o mapa ficou no final da rolagem"): sobe para o topo, depois dos cartões de destaque
-  // e antes de "todos os números do topo". Na tela larga volta ao lugar de origem (marcado por um comentário).
+  
+  
   let marca = null;
   const posMapa = () => {
     const mc = document.querySelector('.p236-mapcard'), T = document.querySelector('#p239-topo'), mais = T && T.querySelector('.p239-mais');
@@ -2074,5 +2052,64 @@ window.addEventListener('hashchange',rota);rota();
       soltar(); posMapa();
     } catch (e) { LOG.erros.push(String(e)); }
   }, 300);
+})();
+</script><script>
+
+(function () {
+  'use strict';
+  const SEL = '[data-go],[data-ach],[data-a],th[data-o],tr[data-esp],.at a,a.sgo,.ir,.hp,.mun';
+  const LOG = window.PROTO240D = { marcados: 0, teclas: 0, erros: [] };
+
+  const css = document.createElement('style');
+  css.textContent =
+    '.p240d-pular{position:absolute;left:8px;top:-60px;z-index:50;padding:8px 14px;font:inherit;font-size:14px;color:#0b1220;' +
+    'background:#fde047;border:0;border-radius:6px;cursor:pointer}.p240d-pular:focus{top:8px}' +
+    '[data-p240d]:focus{outline:none}[data-p240d]:focus-visible{outline:2px solid #fde047;outline-offset:1px;border-radius:3px}' +
+    '.hp[data-p240d]:focus-visible,.mun[data-p240d]:focus-visible{outline:none;stroke:#fde047!important;stroke-width:3px!important}' +
+    '#det:focus{outline:none}';
+  document.head.appendChild(css);
+
+  function nome(e) {
+    const t = e.querySelector && e.querySelector('title');
+    return t ? t.textContent.trim() : '';
+  }
+  function marcar() {
+    try {
+      document.querySelectorAll(SEL).forEach(e => {
+        if (e.hasAttribute('data-p240d') || e.tagName === 'BUTTON' || (e.tagName === 'A' && e.hasAttribute('href'))) return;
+        e.setAttribute('data-p240d', '');
+        e.setAttribute('tabindex', '0');
+        if (!e.hasAttribute('role')) e.setAttribute('role', e.matches('th[data-o],[data-a],.ir,tr[data-esp]') ? 'button' : 'link');
+        if (e.namespaceURI === 'http://www.w3.org/2000/svg' && !e.hasAttribute('aria-label')) { const n = nome(e); if (n) e.setAttribute('aria-label', n); }
+        LOG.marcados++;
+      });
+    } catch (err) { LOG.erros.push(String(err)); }
+  }
+
+  document.addEventListener('keydown', ev => {
+    if (ev.key !== 'Enter' && ev.key !== ' ') return;
+    const t = ev.target;
+    if (!t || !t.hasAttribute || !t.hasAttribute('data-p240d')) return;
+    ev.preventDefault();
+    LOG.teclas++;
+    t.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, view: window }));
+  });
+
+  
+  const pular = document.createElement('button');
+  pular.type = 'button'; pular.className = 'p240d-pular'; pular.textContent = 'Pular o mapa e ir para a ficha';
+  pular.addEventListener('click', () => {
+    const d = document.getElementById('det');
+    if (!d) return;
+    d.setAttribute('tabindex', '-1'); d.focus(); d.scrollIntoView({ block: 'start' });
+  });
+  document.body.insertBefore(pular, document.body.firstChild);
+  const svg = document.getElementById('map');
+  if (svg) { svg.setAttribute('role', 'group'); svg.setAttribute('aria-label', 'Mapa do Paraná: Enter abre o município ou o hospital em foco'); }
+
+  let pendente = false;
+  new MutationObserver(() => { if (!pendente) { pendente = true; requestAnimationFrame(() => { pendente = false; marcar(); }); } })
+    .observe(document.body, { childList: true, subtree: true });
+  marcar();
 })();
 </script></body></html>
