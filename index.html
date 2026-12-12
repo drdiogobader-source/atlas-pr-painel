@@ -315,6 +315,12 @@ body.p239 #map{width:100%;height:auto}
 .p239-sv{font-size:16px;color:#e5e7eb;font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.25}
 .p239-sd{font-size:11.5px;color:#cbd5e1;line-height:1.25}
 .p239-sn{font-size:11.5px;color:#9ca3af;margin:0 0 2px}
+
+/* N1: voltar uma camada no mapa */
+.p239-volta{display:inline-flex;align-items:center;gap:4px;margin:0 0 6px;padding:5px 12px;min-height:32px;font:inherit;font-size:13px;
+  color:var(--ac);background:#0f172a;border:1px solid var(--bd);border-radius:16px;cursor:pointer;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p239-volta:hover{border-color:var(--ac)}
+@media (max-width:700px){.p239-volta{min-height:38px;font-size:13px}}
 /* Piloto 240 (dono, 12/12/2026: "criar uma versao para celular"): camada de celular por cima do 239.
    Só vale abaixo de 700 px. Não muda texto nem número: reordena, solta a rolagem da ficha para a página,
    amplia a área de toque e põe as abas da ficha numa faixa que rola de lado. Tamanhos de letra: os três do A1 (16, 13, 11,5). */
@@ -1955,6 +1961,30 @@ window.addEventListener('hashchange',rota);rota();
     } else if (det) det.style.removeProperty('max-height');
   }
 
+  // N1 (dono, 12/12/2026: "quando clico no mapa so consigo progredir as camadas ... gostaria de uma opcao no mapa para voltar
+  // uma camada"): botão logo acima do mapa que sobe um nível (hospital -> município -> regional -> macro -> Paraná).
+  // Usa as funções do próprio Atlas (pai, rot) e preserva o filtro "/todos" do endereço.
+  function voltarCamada(r) {
+    const svg = $('#map'), card = svg && svg.closest('.card');
+    if (!card) return;
+    let b = $('.p239-volta', card);
+    const [nivel, id] = r.replace(/\/todos$/, '').split('/');
+    const p = (typeof pai === 'function' && nivel !== 'estado') ? pai(nivel, id) : null;
+    if (!p) { if (b) b.remove(); return; }
+    const alvo = p.nivel + '/' + p.id;
+    if (b && b.dataset.alvo === alvo) return;
+    if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'p239-volta';
+      // o alvo é calculado na hora do toque, a partir do endereço atual (o rótulo pode estar 250 ms atrasado)
+      b.addEventListener('click', ev => { ev.stopPropagation();
+        const [n, i] = decodeURIComponent(location.hash.replace(/^#/, '')).replace(/\/todos$/, '').split('/');
+        const q = (n && n !== 'estado' && B.ent[n] && B.ent[n][i]) ? pai(n, i) : null; if (!q) return;
+        location.hash = '#' + q.nivel + '/' + q.id + (/\/todos$/.test(location.hash) ? '/todos' : ''); });
+      svg.parentElement.insertBefore(b, svg); }
+    b.dataset.alvo = alvo;
+    b.textContent = '◂ voltar para ' + (typeof rot === 'function' ? rot(p.nivel, p.id) : alvo);
+    b.title = 'subir um nível no mapa';
+  }
+
   let sinal = '', sujo = true;
   const obs = new MutationObserver(() => { sujo = true; });
   function aplicar() {
@@ -1962,6 +1992,7 @@ window.addEventListener('hashchange',rota);rota();
       const r = pronto(); if (!r) return;
       // S3 retirado a pedido do dono (12/12/2026: tela inicial com "mapa: regionais"); a função fica, sem chamada
       linhasDestino();
+      voltarCamada(r);
       const kp = $('#kpis');
       const sig = r + '|' + (kp ? kp.innerHTML.length : 0) + '|' + ($('#det .cab h2') || {}).textContent + '|' + (($('#b_sintese > summary') || {}).textContent || '') + '|' + (document.querySelectorAll('#det .ir .ip').length);
       if (sig !== sinal || sujo) {
